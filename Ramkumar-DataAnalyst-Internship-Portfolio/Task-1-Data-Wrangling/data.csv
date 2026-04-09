@@ -1,0 +1,1021 @@
+Customer_ID,Name,Age,Gender,Purchase_Amount,Purchase_Date,City,Product_Category,Payment_Method
+182466,Akash Reddy,38.0,Female,130.53,2024/01/23,Delhi,Home,UPI
+173904,Saanvi Kapoor,21.0,M,100.14,2024/05/09,Delhi,Grocery,Wallet
+192336,Diya Nair,34.0,FEMALE,81.76,2024/11/29,Delhi,Beauty,Wallet
+122723,Akash Patel,42.0, m ,101.8,07-Jun-2025,Chennai,Electronics,NetBanking
+124979,Rohan Desai,45.0,Male,42.46,2025-07-03,Bengaluru,Home,NetBanking
+192484,Diya Banerjee,33.0, f ,97.34,14-Sep-2024,Ahmedabad,Fashion,UPI
+150837,Aisha Banerjee,34.0,Male,40.74,06/21/2025,Bengaluru,Grocery,UPI
+192162,  Rahul Malhotra  ,51.0,M,21.49,28-Jul-2024,Chennai,Fashion,UPI
+133019,Riya Reddy,26.0,female,56.57,30-Apr-2024,Ahmedabad,Beauty,Cash
+122965,Neha Sharma,26.0,female,111.11,16-Apr-2025,Jaipur,Grocery,Cash
+164256,Sneha Singh,36.0,female,94.18,2025/07/10,Ahmedabad,Electronics,UPI
+179567,Rahul Patel,16.0,male,67.59,06/28/2025,Kolkata,Home,NetBanking
+172571,Varun Banerjee,42.0,female,90.93,2024/06/22,Pune,Electronics,Wallet
+119990,Kavya Mehta,33.0,M,48.04,01/15/2024,Kolkata,Grocery,Wallet
+174942,Aisha Gupta,31.0,MALE,70.13,30-Jul-2024,Bengaluru,Books,NetBanking
+194602,Aisha Patel,15.0, m ,142.28,2025-09-02,Jaipur,Books,UPI
+136639,Aisha Sharma,38.0,male,28.0,2024/03/11,Delhi,Electronics,NetBanking
+102161,Aarav Malhotra,53.0,MALE,57.75,09-Jan-2024,Chennai,Fashion,NetBanking
+124828,Ishaan Reddy,25.0, f ,136.65,02-Mar-2024,Delhi,Home,Cash
+141703,Arjun Singh,42.0,Female,109.96,10/11/2024,Ahmedabad,Home,Card
+123955,Saanvi Desai,35.0,MALE,115.55,2025-13-40,mumbai,Home,NetBanking
+100437,Meera Nair,32.0,F,76.62,2024/11/10,Ahmedabad,Fashion,Card
+179348,Arjun Sharma,30.0,M,136.39,2025-07-26,Bengaluru,Electronics,UPI
+153315,Aditi Banerjee,44.0,male,39.2,03/02/2025,Mumbai,Grocery,Card
+191526,Aarav Iyer,49.0, m ,161.95,2024-02-02,Pune,Grocery,Wallet
+109010,  Akash Desai  ,39.0,MALE,89.89,23-Mar-2025,Ahmedabad,Fashion,Wallet
+189079,Aditi Kapoor,35.0,female,60.14,2025-07-20,Delhi,Fashion,Cash
+146279,Aisha Malhotra,43.0,MALE,58.41,2025-05-15,Kolkata,Grocery,Card
+181332,Priya Singh,65.0,Female,60.84,2024-01-25,Ahmedabad,Home,Cash
+113913,Aditi Chatterjee,29.0,F,44.77,29-May-2024,Kolkata,Books,Wallet
+133424,Akash Gupta,38.0,FEMALE,41.36,09/30/2024,Mumbai,Home,Card
+194602,Ishaan Reddy,20.0,MALE,68.95,2025-01-05,Bengaluru,Grocery,Cash
+152322,Sneha Banerjee,43.0,male,40.35,2024/12/02,Bengaluru,Grocery,Cash
+199703,Varun Patel,16.0, m ,76.47,2024/04/19,Jaipur,Electronics,UPI
+193437,Aarav Reddy,16.0, m ,28.97,2024/07/29,Kolkata,Beauty,NetBanking
+181711,Kabir Patel,36.0,male,69.3,2025-09-15,Ahmedabad,Fashion,UPI
+144936,Sahil Iyer,29.0, m ,0.0,2025/03/03,Hyderabad,Grocery,UPI
+184357,Aarav Singh,33.0,Male,117.53,21-Nov-2024,Hyderabad,Books,NetBanking
+151885,  Aarav Iyer  ,11.0, m ,94.31,01-May-2025,Kolkata,Grocery,Wallet
+196189,Priya Patel,32.0,female,47.23,2025-07-03,Pune,Fashion,Card
+123544,Akash Singh,36.0,,41.51,07/28/2025,Delhi,Fashion,NetBanking
+150505,Ishaan Chatterjee,25.0,F,41.75,05-May-2025,Hyderabad,Fashion,UPI
+186344,Priya Chatterjee,50.0, f ,26.06,19-Feb-2025,Pune,Books,Card
+129879,Kavya Mehta,22.0,Male,32.93,2024/07/10,Bengaluru,Grocery,NetBanking
+155485,Diya Patel,47.0,M,7489.17,08/27/2024,Jaipur,Beauty,UPI
+170200,Priya Sharma,19.0,Female,28.75,15-Jun-2024,Jaipur,Electronics,Wallet
+119820,Diya Malhotra,40.0,Female,142.63,2025-09-22,Ahmedabad,Fashion,Wallet
+162874,Sahil Mehta,49.0,MALE,72.62,10-Nov-2025,Pune,Fashion,Cash
+116101,Sneha Malhotra,20.0,F,50.7,19-Aug-2024,Mumbai,Grocery,Wallet
+147348,Priya Reddy,69.0, f ,57.8,03/08/2024,Delhi,Electronics,NetBanking
+162781,Saanvi Desai,9.0,FEMALE,208.46,,Bengaluru,Grocery,Card
+155299,Kabir Reddy,25.0,female,86.97,2025/07/03,Jaipur,Fashion,Cash
+168304,Diya Reddy,53.0,M,84.33,02/09/2024,Pune,Grocery,Card
+116512,  Sneha Iyer  ,26.0,Male,117.37,2024-04-14,Bengaluru,Electronics,UPI
+193876,Kabir Joshi,28.0,FEMALE,388.81,05/22/2025,Jaipur,Fashion,UPI
+152647,Arjun Nair,28.0, f ,84.86,16-Dec-2025,Ahmedabad,Electronics,Card
+143209,Aisha Khan,29.0,Female,70.58,20-Sep-2025,Chennai,Beauty,NetBanking
+137092,Riya Joshi,11.0,male,170.84,04-Mar-2024,Ahmedabad,Books,Cash
+156495,Sahil Khan,35.0,female,92.96,2024/10/19,Kolkata,Books,Cash
+109722,Saanvi Mehta,21.0,Female,28.68,01-Jul-2025,Kolkata,Home,Card
+191844,Arjun Sharma,38.0, m ,57.16,2024-08-09,Pune,Electronics,Cash
+169677,Aarav Gupta,-5.0,male,55.65,2024/03/21,Kolkata,Home,Cash
+111887,Rohan Nair,38.0,F,84.37,2025/12/28,Delhi,Beauty,NetBanking
+174882,Aarav Nair,20.0, f ,52.49,04/28/2025,Chennai,Books,NetBanking
+144702,Saanvi Khan,14.0, m ,59.59,2025/09/02,Chennai,Electronics,Wallet
+145045,Kavya Banerjee,36.0, m ,57.17,2025/04/13,Chennai,Home,Card
+159114,Saanvi Banerjee,4.0,F,79.45,2025/11/09,Pune,Home,UPI
+159744,Meera Gupta,26.0,M,119.96,08/22/2025,Pune,Beauty,Card
+149779,Aditi Mehta,59.0,FEMALE,90.62,2025/03/06,Kolkata,Home,Wallet
+192676,Saanvi Banerjee,39.0,M,45.24,09/24/2024,Delhi,Home,NetBanking
+167770,Ananya Kapoor,19.0,M,136.27,2024-05-11,Hyderabad,Beauty,Cash
+196028,Arjun Joshi,14.0,,64.34,2024-05-27, Delhi ,Electronics,Cash
+143887,Sahil Reddy,39.0,Female,161.8,2025-13-40,Hyderabad,Electronics,UPI
+114302,Aditi Banerjee,36.0,Female,30.33,2024-01-14,Hyderabad,Home,Cash
+182821,Meera Gupta,43.0, m ,89.76,09-Jan-2024,Ahmedabad,Home,Wallet
+179275,Akash Patel,38.0,,52.83,2025-10-29,Bengaluru,Beauty,NetBanking
+101783,Ishaan Patel,21.0,male,111.83,2024/12/04,Kolkata,Home,Card
+140078,Meera Iyer,23.0,MALE,22.9,04/20/2024,Delhi,Grocery,Wallet
+103514,Akash Patel,67.0,female,50.3,,Delhi,Books,NetBanking
+147542,Kavya Patel,, f ,28.32,27-May-2025,Mumbai,Home,Cash
+115344,Saanvi Malhotra,36.0,male,104.02,2024/11/02,Chennai,Grocery,Wallet
+142790,Kavya Reddy,150.0, f ,136.69,11-May-2024,Pune,Grocery,UPI
+156577,Rohan Nair,12.0,male,101.76,31-Mar-2025,Pune,Books,Cash
+137361,Diya Khan,42.0,MALE,44.97,2025-08-21,Delhi,Grocery,Card
+102114,Priya Nair,41.0,Female,131.87,12-Nov-2025,Chennai,Home,NetBanking
+127224,  Aisha Singh  ,40.0,Male,143.34,23-Apr-2024, Bengaluru ,Home,Card
+133363,Aditi Patel,34.0, f ,115.27,2025/05/07,Delhi,Grocery,NetBanking
+196177,Arjun Reddy,44.0,Female,45.11,2024/09/26,Bengaluru,Home,NetBanking
+176392,Riya Nair,35.0,Male,53.47,27-Jan-2025,Pune,Books,Card
+186071,Rahul Desai,46.0,M,204.2,2024/10/28,Mumbai,Books,Cash
+163166,Saanvi Reddy,12.0,MALE,77.53,07-May-2024,Hyderabad,Electronics,UPI
+185661,Riya Iyer,8.0,Male,43.44,2025/11/30,Ahmedabad,Grocery,NetBanking
+128985,Kabir Reddy,19.0,F,34.63,01-Apr-2025,Hyderabad,Fashion,Cash
+112934,Sneha Iyer,14.0,F,101.13,2024/12/14,Bengaluru,Home,Cash
+131704,Kavya Gupta,30.0,Male,61.38,2024-02-05,Hyderabad,Beauty,Card
+190553,Sneha Mehta,14.0,FEMALE,70.73,2024/11/25,Chennai,Electronics,Card
+154500,Varun Mehta,48.0,MALE,94.45,04-Jul-2025,Delhi,Electronics,UPI
+137045,Priya Malhotra,25.0,female,69.99,2025/10/16,Jaipur,Home,Card
+110914,Kabir Patel,28.0,Female,82.98,2024-11-13,Chennai,Books,Card
+114126,Rahul Sharma,35.0, f ,,07/12/2025,Kolkata,Beauty,Wallet
+133823,Neha Desai,52.0,Female,113.62,11/13/2025,Delhi,Electronics,Cash
+166485,Sneha Patel,46.0,male,165.31,2024-02-23,Hyderabad,Electronics,UPI
+164794,Rohan Joshi,21.0,female,33.4,2025/02/28,Kolkata,Fashion,Cash
+199138,Sahil Khan,45.0, f ,21.32,07/16/2025,Pune,Home,Cash
+128455,Meera Gupta,22.0,MALE,66.45,29-Apr-2024,Hyderabad,Books,Wallet
+148091,Neha Reddy,,Male,72.0,2024/06/02,Kolkata,Home,Wallet
+155403,Ananya Patel,16.0,M,88.67,2024-05-14,Delhi,Electronics,UPI
+128779,Aisha Mehta,29.0,Female,143.52,2025-03-10,Hyderabad,Books,NetBanking
+153101,Sneha Reddy,37.0, f ,42.33,06-Jul-2025,Ahmedabad,Home,Cash
+184977,Arjun Patel,19.0, m ,,21-Jan-2025,Mumbai,Home,NetBanking
+108602,Ishaan Sharma,54.0,Female,85.59,25-Jun-2024,Delhi,Home,Card
+150330,Rohan Gupta,24.0,Male,114.14,02-Apr-2025,Jaipur,Grocery,Wallet
+183273,Kavya Malhotra,49.0, f ,80.96,2025-04-13,Jaipur,Fashion,Cash
+176784,Rahul Khan,44.0,male,111.61,01-Jun-2024,Hyderabad,Home,Wallet
+196750,Riya Mehta,34.0, m ,81.43,2024-01-17,Delhi,Home,Wallet
+103616,Saanvi Nair,35.0,Male,71.97,19-Dec-2025,Delhi,Electronics,Wallet
+101574,Aditi Patel,24.0, f ,140.98,01/01/2025,Mumbai,Beauty,UPI
+143671,Meera Reddy,26.0,male,68.01,2024/12/17,Bengaluru,Fashion,UPI
+138331,Priya Chatterjee,34.0,FEMALE,42.83,2024-09-10,Chennai,Fashion,UPI
+163956,Akash Mehta,44.0,MALE,15.69,03/18/2024,Pune,Books,Wallet
+142588,Saanvi Malhotra,41.0,male,,02/08/2025,Bengaluru,Fashion,Card
+169479,Ishaan Banerjee,27.0,MALE,151.02,04/14/2024,Mumbai,Books,NetBanking
+140409,Priya Singh,31.0,M,95.32,21-Oct-2024,Mumbai,Electronics,Wallet
+170516,Aarav Khan,30.0,M,100.22,23-Feb-2024,Ahmedabad,Grocery,NetBanking
+154301,Arjun Chatterjee,30.0,FEMALE,71.65,2025-11-07,Delhi,Grocery,UPI
+148925,Akash Malhotra,36.0,Male,127.17,2025/07/09,Bengaluru,Fashion,NetBanking
+128472,Akash Patel,35.0, m ,73.39,2024-12-23,Jaipur,Home,Cash
+166286,Aarav Malhotra,21.0,FEMALE,93.07,2025-06-11,Mumbai,Books,NetBanking
+153606,Sahil Kapoor,44.0,Female,41.19,2025-04-17,Delhi,Books,Wallet
+160283,Riya Banerjee,70.0,M,82.34,13-Nov-2024, Chennai ,Electronics,Cash
+187920,Rahul Khan,49.0,F,73.0,10-Nov-2025,Mumbai,Fashion,UPI
+195914,Ananya Iyer,36.0,M,124.59,17-May-2025,Mumbai,Electronics,NetBanking
+193612,Ishaan Chatterjee,54.0,,196.71,09/07/2025,Jaipur,Beauty,Cash
+150501,Ishaan Joshi,35.0,Male,94.71,2025/07/10,Mumbai,Beauty,Cash
+166598,Meera Khan,15.0, m ,75.25,2024/10/04,Bengaluru,Beauty,Card
+103741,Aditi Patel,35.0,Female,100.75,10/24/2024,Pune,Electronics,Wallet
+160283,Riya Banerjee,70.0,M,82.34,13-Nov-2024, Chennai ,Electronics,Cash
+194059,Akash Gupta,51.0,female,84.88,14-Apr-2025,Hyderabad,Books,Wallet
+166059,Priya Khan,29.0,Male,126.42,2025-12-09,Mumbai,Grocery,NetBanking
+148230,Riya Reddy,43.0,MALE,112.33,2025-09-22,Chennai,Beauty,Cash
+104235,Meera Joshi,44.0, m ,74.75,2025/02/10,Mumbai,Fashion,Card
+149562,Kabir Chatterjee,49.0,M,91.05,2024/10/31,Kolkata,Beauty,NetBanking
+110674,Meera Khan,38.0,FEMALE,149.67,2024-06-26,Jaipur,Grocery,UPI
+117671,Priya Reddy,34.0, f ,60.51,09-Jul-2024,Ahmedabad,Beauty,UPI
+150931,Neha Chatterjee,41.0,Male,146.99,11/26/2024,Mumbai,Beauty,Card
+177875,Varun Patel,45.0,MALE,75.1,2024-05-21,Pune,Electronics,NetBanking
+133429,Varun Desai,33.0,MALE,97.22,2025-04-10,Bengaluru,Fashion,UPI
+181979,Aisha Khan,33.0,female,61.38,2025/02/23,Delhi,Fashion,NetBanking
+127584,Riya Kapoor,21.0,Male,18.24,2025-12-23,Bengaluru,Home,UPI
+161630,Diya Gupta,34.0,female,23.45,02/04/2025,Ahmedabad,Electronics,NetBanking
+105539,Ananya Desai,26.0, f ,26.6,2025-04-17,Pune,Home,Cash
+104380,Varun Singh,23.0,F,,2024-01-03,Chennai,Grocery,Cash
+143961,Aarav Kapoor,34.0,M,110.27,02/25/2025,Mumbai,Grocery,UPI
+198442,Kavya Desai,36.0, m ,180.0,2025/08/15,Hyderabad,Grocery,Wallet
+164386,Aditi Nair,41.0, f ,51.72,2025/06/29,Mumbai,Books,UPI
+146294,Rohan Reddy,28.0,Female,160.57,2024-06-01,Hyderabad,Fashion,Wallet
+154028,Riya Nair,42.0,female,107.75,11/05/2025,Bengaluru,Home,Card
+106792,Riya Khan,30.0,F,67.89,2025/03/17,Ahmedabad,Fashion,Card
+137418,Rohan Malhotra,, f ,84.12,2024/04/17,Bengaluru,Home,Cash
+133894,Saanvi Banerjee,26.0,male,87.8,2024-11-21,Hyderabad,Books,Card
+174678,Rohan Patel,48.0, m ,56.84,01-Mar-2025,Jaipur,Books,Cash
+124387,Sneha Gupta,13.0,MALE,71.6,12-Dec-2025,Kolkata,Beauty,Cash
+123570,Kabir Banerjee,32.0,,80.25,17-Sep-2024,kolkata,Electronics,NetBanking
+126352,Arjun Gupta,33.0,F,61.01,2025-01-14,Hyderabad,Electronics,Cash
+193123,Riya Mehta,33.0,male,71.67,2025-12-18,Chennai,Home,Card
+125448,Kavya Joshi,27.0, f ,125.84,15-Nov-2024,Kolkata,Home,Wallet
+115361,Aarav Desai,37.0,M,44.57,28-Jul-2025,Jaipur,Home,NetBanking
+125338,Rahul Singh,36.0,female,109.28,23-Mar-2024,Chennai,Electronics,Cash
+182605,Aisha Kapoor,47.0,female,81.8,2024-01-14,Kolkata,Fashion,UPI
+180069,Riya Iyer,31.0,M,172.47,2024/02/16,Bengaluru,Books,UPI
+180759,Ananya Singh,30.0,FEMALE,31.01,2025/06/24,Delhi,Electronics,NetBanking
+141181,Akash Nair,33.0,M,51.17,03/23/2024,Hyderabad,Books,Wallet
+130995,Kabir Khan,,FEMALE,129.26,08/03/2025,Bengaluru,Fashion,UPI
+126114,Priya Mehta,29.0,female,86.95,24-Dec-2025,Pune,Fashion,UPI
+162185,Aisha Banerjee,50.0,female,56.45,11/04/2025, Hyderabad ,Beauty,Card
+192252,Rohan Malhotra,32.0,FEMALE,132.28,2024/03/31,Hyderabad,Fashion,Wallet
+190553,Akash Banerjee,24.0, f ,89.76,,kolkata,Fashion,UPI
+109998,Akash Patel,22.0,female,32.89,18-Dec-2025,Hyderabad,Books,Cash
+152263,Kavya Sharma,24.0,FEMALE,135.66,2024/03/14,Ahmedabad,Books,Wallet
+159604,Ishaan Mehta,24.0,Male,279.97,2024/11/28,Chennai,Books,UPI
+158111,Rahul Joshi,33.0, f ,42.43,2024/11/08,Chennai,Beauty,Wallet
+158764,Saanvi Desai,36.0,FEMALE,-86.53,2024-05-25,Bengaluru,Books,Cash
+187793,Aarav Khan,-5.0,F,0.0,02/26/2025,Pune,Fashion,Card
+150074,Akash Joshi,38.0,female,54.97,31-Oct-2024,Delhi,Books,Card
+154451,Kavya Sharma,13.0,male,101.35,04/08/2024,Delhi,Books,Wallet
+147936,Kavya Desai,26.0,MALE,32.33,2024-09-27,Delhi,Electronics,UPI
+179681,Aisha Khan,32.0, m ,76.13,2024-08-16,Chennai,Beauty,UPI
+159855,  Aditi Malhotra  ,20.0,M,86.45,19-Dec-2025,Pune,Books,Cash
+104417,Ananya Nair,40.0,MALE,59.58,08-Jul-2024,Ahmedabad,Beauty,Wallet
+151273,Arjun Chatterjee,32.0,Female,63.95,07/30/2024,Chennai,Home,Cash
+160157,Ishaan Gupta,30.0,male,40.04,2024/12/24,Delhi,Fashion,UPI
+127712,Priya Khan,18.0, m ,100.2,19-Oct-2025,Ahmedabad,Beauty,Cash
+162601,Aarav Chatterjee,35.0,M,61.02,03/07/2025,Hyderabad,Books,Card
+179265,Varun Sharma,23.0,MALE,36.92,2024-09-25,Ahmedabad,Books,Card
+182539,Arjun Banerjee,46.0,Female,138.06,17-Feb-2024,Mumbai,Fashion,UPI
+115792,Ishaan Kapoor,26.0,M,29.4,2024-04-29,Pune,Grocery,Wallet
+163640,Meera Singh,42.0,female,,04/03/2025,Delhi,Home,Card
+191371,Sahil Kapoor,54.0,female,48.6,07-Sep-2024,Delhi,Grocery,NetBanking
+176864,Ishaan Kapoor,30.0, m ,49.71,09-Sep-2024,Hyderabad,Fashion,NetBanking
+188163,Kavya Mehta,39.0,Female,67.51,09-Mar-2025,Kolkata,Electronics,Wallet
+128644,Aisha Patel,44.0,Female,48.29,08/29/2025,Chennai,Beauty,Cash
+112192,Varun Joshi,33.0,Male,76.51,12/11/2025,Kolkata,Grocery,Card
+197957,Aarav Iyer,32.0,MALE,111.77,02/23/2025,Ahmedabad,Grocery,UPI
+109172,Sneha Singh,34.0,MALE,48.11,02-Jun-2025,Pune,Books,Wallet
+127053,Aarav Desai,25.0,male,66.46,2024-08-11,Mumbai,Grocery,Cash
+103081,Ishaan Sharma,14.0,F,42.31,2024/03/16,Chennai,Electronics,Wallet
+144231,Meera Singh,11.0,male,74.73,2025-04-28,Mumbai,Grocery,Wallet
+164923,Varun Reddy,18.0, f ,59.61,08/15/2024,Chennai,Books,UPI
+113652,Diya Iyer,2.0,Male,53.4,03/26/2025,Bengaluru,Fashion,NetBanking
+178030,Sneha Banerjee,28.0,MALE,42.77,03/19/2025,Jaipur,Books,Wallet
+117059,Sneha Desai,53.0,male,57.01,23-Mar-2024,Pune,Books,Wallet
+124938,Priya Chatterjee,41.0,Male,104.92,21-Nov-2025,Pune,Home,UPI
+145329,Neha Khan,51.0,F,1650.6,2025-08-17,Hyderabad,Beauty,Wallet
+193681,Arjun Reddy,22.0,F,95.69,2024/02/20,Hyderabad,Books,Wallet
+182978,Saanvi Joshi,35.0,M,101.24,2025/04/08,Jaipur,Electronics,Card
+145565,Akash Khan,35.0,F,86.96,2024/01/21,Jaipur,Electronics,UPI
+104491,Ishaan Kapoor,36.0,F,77.39,13-Jul-2025,Ahmedabad,Fashion,Wallet
+158825,Ananya Iyer,44.0, m ,35.68,2025-03-30,Mumbai,Fashion,Wallet
+192480,Aarav Malhotra,30.0, m ,35.19,06/09/2024,Chennai,Beauty,Card
+156449,Kabir Gupta,45.0,MALE,55.67,2024-03-27,Delhi,Books,Card
+144341,Diya Singh,37.0,Female,37.59,2024/08/30,Jaipur,Beauty,Card
+172774,Sahil Desai,23.0,MALE,45.35,2025/05/01,Delhi,Home,Wallet
+178273,Rohan Sharma,62.0,M,59.86,2025-05-03,Pune,Fashion,Cash
+141580,Kavya Patel,29.0,male,52.19,09-May-2024,Ahmedabad,Electronics,UPI
+163291,Sahil Khan,45.0,FEMALE,52.38,09/24/2024,Pune,Grocery,NetBanking
+130217,Arjun Khan,48.0,MALE,232.86,12/04/2025,Bengaluru,Grocery,Cash
+181402,Aisha Malhotra,36.0,male,39.42,19-Mar-2024,Kolkata,Beauty,UPI
+104321,Ananya Mehta,66.0,Female,67.96,2024/07/15,Hyderabad,Grocery,Card
+190062,Arjun Chatterjee,44.0,male,47.84,12/22/2025,Hyderabad,Books,NetBanking
+123264,Sahil Singh,41.0, m ,187.09,2024/08/26,Jaipur,Grocery,Card
+132582,Ishaan Nair,32.0,male,46.84,2025-01-22,Bengaluru,Grocery,Wallet
+121458,Diya Malhotra,36.0,M,86.21,2024/11/19,Ahmedabad,Books,Wallet
+156728,Kabir Chatterjee,28.0,male,115.58,03/08/2025,Hyderabad,Home,Wallet
+119230,Akash Gupta,40.0,female,76.8,01-Sep-2024,Jaipur,Books,Cash
+100547,Riya Reddy,6.0,F,118.81,12-Mar-2025,Hyderabad,Beauty,NetBanking
+192750,Sneha Gupta,28.0,M,112.27,08-Nov-2024,Kolkata,Fashion,Cash
+149930,Akash Singh,11.0,male,148.19,27-Aug-2024,Delhi,Electronics,Cash
+193593,Meera Singh,26.0,F,179.07,20-Sep-2025,Kolkata,Fashion,Card
+158106,Aarav Iyer,26.0,M,47.48,2025/02/09,Hyderabad,Electronics,UPI
+163001,Aisha Desai,54.0,M,54.72,2025/02/20,Chennai,Fashion,Card
+195377,Kabir Gupta,19.0, f ,149.12,2024/02/23,Pune,Books,UPI
+145577,Neha Patel,29.0,female,445.44,02/06/2024,Kolkata,Beauty,Wallet
+189703,Varun Desai,35.0,MALE,149.32,05/21/2024,Kolkata,Electronics,Cash
+171946,Diya Kapoor,37.0, m ,82.47,2025-08-26,Ahmedabad,Fashion,Cash
+131033,Aarav Khan,48.0,FEMALE,64.72,2025/12/02,JAIPUR,Fashion,Wallet
+160719,Akash Khan,37.0,FEMALE,42.44,2025/04/23,Mumbai,Grocery,UPI
+110774,Arjun Sharma,40.0,FEMALE,1068.5400000000002,2024/10/16,Hyderabad,Grocery,UPI
+177838,Aisha Chatterjee,42.0,M,120.2,01/21/2025,Kolkata,Home,UPI
+170990,Ananya Banerjee,32.0,FEMALE,40.2,23-Jan-2025,Delhi,Home,UPI
+165457,Neha Singh,36.0,FEMALE,252.49,03-Nov-2024,Mumbai,Grocery,Cash
+110641,Arjun Malhotra,26.0,F,101.43,05/07/2024,Kolkata,Electronics,Cash
+133558,Sahil Sharma,27.0,Male,53.28,10/01/2025,Chennai,Beauty,Cash
+157241,Meera Kapoor,47.0,F,81.69,2024/06/14,Chennai,Books,UPI
+104161,Varun Reddy,35.0, f ,63.61,2025-06-18,Chennai,Fashion,Wallet
+151599,Kavya Nair,37.0,male,46.97,2024-04-17,Chennai,Electronics,Card
+182595,Akash Patel,42.0,,90.73,24-Dec-2024,Ahmedabad,Home,UPI
+146165,Varun Malhotra,42.0,Female,43.62,2025/11/08,Bengaluru,Grocery,Cash
+124783,Kavya Chatterjee,26.0,FEMALE,44.51,06/14/2024,Chennai,Electronics,NetBanking
+155458,Diya Mehta,11.0, f ,49.48,2025/04/02,Chennai,Fashion,UPI
+145741,Rahul Reddy,27.0,Male,63.97,14-Sep-2024,Chennai,Beauty,NetBanking
+127075,Kabir Patel,44.0,,100.25,2024-12-13,Jaipur,Grocery,UPI
+183713,Sahil Desai,41.0,Male,57.28,2025/04/30,Jaipur,Books,Cash
+172881,Rohan Desai,44.0,F,62.77,,Chennai,Books,NetBanking
+122690,Akash Reddy,44.0,F,2371.6,2025/05/08,Delhi,Grocery,NetBanking
+162976,Ananya Iyer,24.0,female,72.9,15-Jul-2024,Hyderabad,Beauty,NetBanking
+114024,Rahul Iyer,50.0,MALE,85.01,2024/08/03,Hyderabad,Books,Wallet
+116068,Varun Khan,25.0,Female,60.11,2025-05-05,Hyderabad,Grocery,UPI
+152102,Riya Kapoor,45.0, m ,73.97,2025-13-40,Jaipur,Home,UPI
+136065,Varun Singh,38.0,male,75.74,09/20/2024,Pune,Books,Cash
+114778,Sahil Iyer,22.0,MALE,97.31,09/07/2024,Delhi,Books,Card
+116553,Aarav Joshi,56.0,M,197.72,10/08/2024,Ahmedabad,Home,Card
+191601,Sahil Chatterjee,30.0, m ,44.11,01/30/2024,Hyderabad,Home,Wallet
+141257,Kabir Gupta,44.0,male,56.65,2024-10-07,Jaipur,Books,Cash
+177025,Aditi Iyer,11.0,female,97.05,18-Mar-2025,Mumbai,Fashion,Cash
+185859,Sneha Iyer,25.0,F,61.87,2025/03/06,Hyderabad,Home,UPI
+119977,Saanvi Banerjee,21.0,FEMALE,80.95,27-Jul-2025,Ahmedabad,Fashion,Cash
+193322,Arjun Singh,32.0,F,44.84,2025-01-12,Mumbai,Books,Wallet
+168249,Rohan Joshi,47.0,MALE,93.69,2024/12/01,Kolkata,Books,UPI
+155299,Kabir Reddy,25.0,female,86.97,2025/07/03,Jaipur,Fashion,Cash
+176618,Neha Iyer,42.0, m ,50.27,06/22/2024,Chennai,Grocery,Cash
+173462,Akash Patel,53.0,F,83.46,29-Oct-2024,Delhi,Electronics,NetBanking
+148665,Riya Singh,26.0, m ,114.3,02-Mar-2025,Kolkata,Fashion,UPI
+144703,Aditi Mehta,28.0,Male,88.98,2025/09/18,Bengaluru,Beauty,Card
+113221,Sneha Sharma,12.0,MALE,42.05,05-Aug-2024,KOLKATA,Fashion,NetBanking
+136419,  Varun Reddy  ,38.0,F,111.53,2024-05-24,Pune,Home,Wallet
+194773,Diya Malhotra,52.0,female,50.37,25-May-2025,Delhi,Fashion,NetBanking
+193137,Rahul Malhotra,31.0,F,48.97,2025-04-09,Hyderabad,Fashion,UPI
+198020,Riya Malhotra,54.0,Female,46.06,2024-02-19,Bengaluru,Fashion,Wallet
+157741,Saanvi Joshi,54.0,F,90.15,2025-07-12,Jaipur,Electronics,Wallet
+124548,Riya Banerjee,54.0, m ,49.23,21-Aug-2024,Bengaluru,Beauty,UPI
+189191,Sahil Desai,31.0,Male,177.39,2025/07/11,Kolkata,Fashion,Card
+117945,Ananya Nair,34.0,Male,58.07,07/10/2025,Ahmedabad,Home,Card
+147416,Aarav Patel,30.0,MALE,67.45,2025-06-21,Bengaluru,Electronics,UPI
+102485,Ananya Nair,51.0,Male,101.94,2025-05-24,Bengaluru,Books,Cash
+109417,Meera Chatterjee,37.0,Female,89.92,08-Aug-2024,Bengaluru,Books,Wallet
+134259,Riya Khan,150.0, m ,29.91,01/29/2024,Bengaluru,Grocery,UPI
+106113,Aisha Chatterjee,13.0,MALE,102.0,2024/08/03,Pune,Fashion,NetBanking
+143715,Varun Iyer,37.0,F,76.92,12/13/2025,Kolkata,Beauty,UPI
+128050,Aarav Gupta,52.0,Male,36.72,07/23/2025,Mumbai,Books,Cash
+165193,  Arjun Iyer  ,28.0,MALE,35.9,2025/06/17,Chennai,Electronics,Cash
+118291,Kabir Iyer,41.0, f ,38.1,17-Mar-2025,MUMBAI,Books,Wallet
+162730,Aarav Malhotra,19.0, m ,74.97,2024-10-06,Jaipur,Home,Cash
+110857,Sahil Banerjee,47.0,Male,88.19,2024/07/24,Hyderabad,Home,NetBanking
+171689,Rohan Kapoor,16.0,MALE,99.95,2025-04-20,Delhi,Beauty,NetBanking
+185434,Kabir Singh,41.0,M,49.22,05/15/2025,Delhi,Grocery,UPI
+100530,Varun Patel,43.0,male,87.52,2024-10-02,Mumbai,Beauty,NetBanking
+177899,Riya Gupta,40.0,male,71.54,22-Jan-2025,Jaipur,Grocery,Cash
+157921,Varun Malhotra,38.0,FEMALE,51.03,11/01/2025,Ahmedabad,Fashion,Cash
+112492,Sneha Gupta,,FEMALE,41.57,2025-08-01,Kolkata,Home,UPI
+174860,Ishaan Gupta,24.0,Female,89.47,18-Sep-2024,Kolkata,Beauty,NetBanking
+128390,Kavya Desai,,FEMALE,81.14,09/22/2024,Pune,Books,NetBanking
+116127,Akash Nair,14.0,,,2024/07/10,Kolkata,Books,Wallet
+152966,Rohan Kapoor,24.0,Female,133.3,2025-06-20,Kolkata,Grocery,Wallet
+173749,Diya Malhotra,35.0, f ,117.91,09/04/2025,Jaipur,Books,Card
+160310,Diya Chatterjee,55.0,MALE,88.05,2024-05-27, Pune ,Home,Wallet
+146003,Meera Banerjee,37.0,M,46.05,09/14/2025,Hyderabad,Home,NetBanking
+152255,Sahil Singh,34.0,Male,46.6,27-Oct-2024,Delhi,Electronics,UPI
+169736,Meera Patel,19.0,female,46.48,2024-11-28,Hyderabad,Fashion,Wallet
+166191,Neha Nair,48.0,,89.9,23-Oct-2024,Hyderabad,Beauty,Card
+190943,Saanvi Kapoor,49.0,male,39.39,19-Mar-2024,Ahmedabad,Home,Card
+196129,Sneha Gupta,41.0,Female,84.58,06/17/2025,Hyderabad,Books,Card
+140403,Arjun Desai,32.0, f ,63.72,03/20/2025,Bengaluru,Fashion,Cash
+125051,Arjun Patel,32.0, f ,83.61,08/13/2024,Delhi,Grocery,NetBanking
+115632,Kabir Joshi,8.0,MALE,104.25,2024/06/17,Bengaluru,Home,Cash
+115761,Riya Desai,38.0,male,118.69,2025-08-15,Jaipur,Books,UPI
+188414,Ananya Chatterjee,29.0,FEMALE,234.73,2024/02/12,Mumbai,Books,NetBanking
+190265,  Diya Singh  ,18.0,MALE,84.1,01/05/2024,Mumbai,Electronics,Cash
+161469,Aditi Desai,23.0, f ,27.06,06/14/2025,Mumbai,Electronics,Card
+109332,Arjun Singh,18.0,female,114.51,12/13/2024,Hyderabad,Home,NetBanking
+139757,Varun Sharma,17.0, f ,88.52,2025-04-20,Pune,Beauty,UPI
+119482,Aditi Desai,37.0, m ,43.3,06-Nov-2025,Kolkata,Books,UPI
+157936,Rahul Nair,35.0,male,88.38,2025/10/15,Mumbai,Home,Card
+111973,Riya Singh,42.0, m ,84.43,2024-05-08,Mumbai,Beauty,Card
+108449,Kabir Malhotra,25.0,,43.96,2024/08/24,Chennai,Books,UPI
+166356,Ananya Iyer,32.0,Female,91.3,28-Mar-2024,Ahmedabad,Electronics,Card
+154690,Akash Khan,47.0,Female,121.23,2024/04/12,Kolkata,Home,Card
+114792,Neha Sharma,30.0,F,52.4,2025/04/05,Jaipur,Home,Cash
+177798,Sahil Patel,49.0,M,20.15,04/04/2025,Delhi,Books,Wallet
+178900,Kavya Chatterjee,18.0, m ,68.5,2024-08-29,Pune,Grocery,Wallet
+166981,Saanvi Iyer,33.0, f ,135.53,05-Oct-2025,Chennai,Fashion,Card
+182167,Rahul Joshi,40.0,F,28.41,03/07/2024,Chennai,Home,Wallet
+100991,Rahul Banerjee,6.0, f ,53.14,2025-13-40,Pune,Home,UPI
+199237,Kavya Singh,36.0,MALE,117.23,06/29/2024,Hyderabad,Electronics,UPI
+171540,Rohan Khan,40.0, m ,71.58,2024-08-18,Chennai,Books,UPI
+159443,Kavya Desai,62.0,male,41.23,06/15/2025,Hyderabad,Home,Card
+122341,Ishaan Desai,46.0,male,53.09,2024/08/30,Hyderabad,Beauty,Wallet
+132069,Riya Khan,36.0, f ,118.84,10-Jan-2025,Pune,Grocery,Card
+189167,Aisha Gupta,32.0,Female,57.61,27-Apr-2024,Delhi,Electronics,NetBanking
+155920,Rohan Singh,36.0,F,41.3,2025-02-13,Bengaluru,Home,Card
+102899,Varun Iyer,38.0,female,35.74,2025-10-04,Delhi,Electronics,Wallet
+167224,Diya Iyer,35.0,M,75.48,06-Nov-2024,Ahmedabad,Grocery,Card
+147787,Aarav Singh,14.0,female,76.49,2025-08-14,Delhi,Books,Card
+100651,Sahil Reddy,30.0, f ,99.1,05/24/2024,Kolkata,Grocery,Cash
+143141,Priya Joshi,42.0, m ,93.3,21-Nov-2024,Kolkata,Electronics,NetBanking
+108925,Saanvi Malhotra,,male,120.59,2024/09/16,Kolkata,Electronics,Cash
+173029,Riya Iyer,,F,54.7,27-Jul-2024,Jaipur,Books,Cash
+184504,Rahul Iyer,36.0,M,60.57,2025/03/29,Ahmedabad,Home,Wallet
+185113,Sahil Banerjee,39.0,MALE,105.03,06/18/2025,Pune,Beauty,Wallet
+166166,Diya Joshi,38.0, m ,39.45,09/05/2024,Mumbai,Electronics,NetBanking
+183099,Ananya Joshi,19.0,Male,74.56,2025-13-40,BENGALURU,Fashion,Cash
+160592,Akash Singh,47.0,MALE,61.76,2025/07/03,Bengaluru,Electronics,Card
+171992,Ananya Nair,22.0,Female,84.58,2025-01-22,Delhi,Beauty,UPI
+177155,Ishaan Desai,41.0,,48.89,2025-12-12,Mumbai,Electronics,Wallet
+156523,Saanvi Gupta,51.0,MALE,128.45,2024/01/28,Jaipur,Electronics,Wallet
+107020,Riya Kapoor,36.0,F,57.68,24-Jan-2025,Chennai,Beauty,Cash
+189354,Aisha Desai,28.0, f ,112.0,2024/07/25,Hyderabad,Books,UPI
+194785,Aarav Nair,35.0,FEMALE,117.25,2025-04-14,Pune,Home,NetBanking
+187269,Ishaan Khan,30.0,FEMALE,116.21,2025-09-29,Kolkata,Home,Cash
+143521,Meera Malhotra,35.0, m ,76.24,12/26/2025,Ahmedabad,Home,NetBanking
+129867,Saanvi Chatterjee,29.0,MALE,33.87,03-May-2024,Pune,Beauty,UPI
+115231,Sneha Gupta,22.0,M,33.81,2025-04-22,Bengaluru,Home,Cash
+189344,Ananya Iyer,17.0,FEMALE,22.14,2025/05/23,ahmedabad,Books,Wallet
+141815,Rohan Patel,48.0,F,59.57,01/31/2025,Jaipur,Grocery,Card
+137637,Aarav Nair,15.0,Female,40.51,26-Nov-2024,Mumbai,Home,Card
+146955,Aarav Reddy,40.0, m ,65.32,2025/02/22,Bengaluru,Electronics,Card
+126697,Sahil Khan,,Male,45.78,02/08/2025,Hyderabad,Beauty,Cash
+155357,Rahul Desai,32.0, m ,89.33,2024/03/15,Chennai,Beauty,NetBanking
+136367,Rohan Khan,45.0,MALE,134.68,09/19/2024,Jaipur,Fashion,Cash
+195562,Varun Chatterjee,23.0, f ,159.21,07-Jun-2024,jaipur,Grocery,UPI
+123645,Rahul Singh,41.0, f ,95.55,01/27/2024,Mumbai,Beauty,Cash
+199266,Diya Singh,37.0,female,26.77,2024/02/08,Hyderabad,Fashion,UPI
+139363,Sahil Khan,29.0,FEMALE,50.47,2024/09/18,Delhi,Grocery,Cash
+180202,Akash Patel,20.0,Female,60.47,06/30/2025,Mumbai,Fashion,UPI
+153272,Ananya Banerjee,31.0, f ,45.73,2024/09/13,Jaipur,Fashion,Wallet
+130395,Aditi Mehta,, f ,157.68,2024-03-13,Jaipur,Electronics,Card
+108438,Kavya Iyer,26.0,Female,-29.65,11-Mar-2025,Kolkata,Home,Card
+141795,Meera Desai,17.0,male,87.12,2024/10/16,Ahmedabad,Grocery,UPI
+154542,Neha Nair,59.0,,82.11,06-Oct-2025,Bengaluru,Grocery,Cash
+109911,Aditi Khan,35.0,M,28.83,01/27/2025,Jaipur,Electronics,Cash
+136181,Riya Gupta,40.0,F,148.81,02/15/2024,Mumbai,Electronics,Wallet
+109567,Neha Desai,40.0,female,13.32,11-Oct-2025,Bengaluru,Beauty,UPI
+120235,Aditi Desai,30.0, m ,57.6,2024-03-05,Delhi,Grocery,NetBanking
+102271,Sneha Desai,27.0, m ,132.14,02/16/2025,Jaipur,Books,NetBanking
+181656,Diya Kapoor,47.0,Male,77.49,2025-07-20,Bengaluru,Electronics,Wallet
+198273,Sahil Mehta,42.0,Female,492.61,2025/08/07,Delhi,Home,Card
+172235,Akash Kapoor,30.0,FEMALE,,02-Aug-2024,Bengaluru,Grocery,NetBanking
+108594,Sahil Reddy,46.0,FEMALE,95.42,2024-08-13,Ahmedabad,Books,Wallet
+176628,Saanvi Sharma,38.0,F,76.61,13-Nov-2025,Ahmedabad,Electronics,Card
+194914,Saanvi Kapoor,45.0,male,78.98,19-Mar-2024,Kolkata,Grocery,UPI
+112992,Meera Singh,31.0,Male,37.76,2025-05-13,Hyderabad,Home,NetBanking
+136078,Neha Gupta,41.0,Female,90.23,2024-06-08,Mumbai,Electronics,NetBanking
+180439,Neha Singh,39.0,M,,01-Jan-2024,Mumbai,Fashion,Wallet
+130866,Arjun Nair,42.0,Male,104.84,10/27/2024,Chennai,Home,NetBanking
+185340,Kavya Reddy,49.0,male,77.62,01/04/2024,Mumbai,Fashion,NetBanking
+139092,Aditi Kapoor,47.0,Male,71.08,2024-08-02,Hyderabad,Beauty,UPI
+149276,Priya Banerjee,23.0,F,102.49,2025/03/11,ahmedabad,Electronics,Wallet
+112757,Priya Desai,21.0,FEMALE,99.32,06-Jul-2024,Jaipur,Grocery,Cash
+111372,Meera Mehta,37.0,male,133.9,10/13/2024,Delhi,Beauty,Cash
+109509,Rohan Patel,22.0, m ,85.76,29-Apr-2025,Chennai,Grocery,Wallet
+109056,Rohan Nair,34.0,MALE,70.86,09/09/2024,Hyderabad,Home,NetBanking
+187920,Rahul Khan,49.0,F,73.0,10-Nov-2025,Mumbai,Fashion,UPI
+113105,Neha Khan,-0.0,,210.48,12/29/2025,Delhi,Books,Card
+195251,Rohan Kapoor,34.0,Female,57.66,01-Jan-2025,Bengaluru,Beauty,UPI
+144615,Diya Khan,27.0, f ,91.81,2024/05/27,Bengaluru,Electronics,UPI
+175808,Sahil Malhotra,2.0,MALE,72.44,2024/02/05,Jaipur,Electronics,Cash
+123256,Varun Banerjee,29.0,Male,54.77,04/13/2024,Bengaluru,Electronics,Card
+147156,Sneha Khan,,FEMALE,74.92,27-Jun-2025,Kolkata,Books,Cash
+113455,Diya Banerjee,37.0,Female,69.16,10-May-2024,Hyderabad,Home,Wallet
+154656,Kabir Kapoor,44.0,Male,109.12,27-Jun-2024,Delhi,Fashion,Wallet
+102510,Arjun Kapoor,29.0,FEMALE,32.4,2024-01-18,Hyderabad,Electronics,NetBanking
+118146,Rohan Sharma,25.0,female,47.02,2024/07/30,Hyderabad,Grocery,UPI
+192581,Meera Khan,29.0,female,19.28,01/02/2024, Bengaluru ,Books,Card
+174518,Sahil Desai,39.0,male,98.26,07-Jan-2024,Ahmedabad,Home,Cash
+178156,Saanvi Iyer,32.0,female,43.35,05-Aug-2024, Pune ,Books,Cash
+197312,Rohan Singh,22.0,FEMALE,22.49,2025-01-15,Kolkata,Beauty,Card
+144878,Akash Banerjee,31.0,M,63.24,05/10/2025,Chennai,Grocery,Cash
+117464,Neha Singh,34.0,FEMALE,100.54,2025/11/25,Kolkata,Beauty,Card
+137946,Sahil Banerjee,37.0,F,87.56,,Jaipur,Home,Wallet
+124591,Ishaan Malhotra,45.0,Male,25.25,02/15/2024,Pune,Fashion,Cash
+112933,Ishaan Joshi,36.0,FEMALE,208.34,2025/03/27,Ahmedabad,Home,Card
+120273,Rohan Sharma,41.0,Male,64.24,09/10/2024,Jaipur,Home,Card
+119463,Ishaan Khan,39.0,Female,91.79,2025/04/25,Kolkata,Beauty,Card
+124097,Sahil Singh,47.0,female,109.65,2025/06/12,Chennai,Home,NetBanking
+114387,Aisha Desai,22.0, f ,50.03,2024/04/18,Mumbai,Beauty,Cash
+146165,Varun Malhotra,42.0,Female,43.62,2025/11/08,Bengaluru,Grocery,Cash
+119304,Kabir Sharma,30.0,male,67.05,23-Feb-2025,Delhi,Fashion,UPI
+198968,Ananya Iyer,43.0,Male,56.67,2025/03/20,Bengaluru,Fashion,NetBanking
+168071,Aarav Iyer,29.0,female,127.39,2025-03-15,Delhi,Grocery,Card
+198002,Rohan Gupta,39.0,F,142.34,06/03/2025,JAIPUR,Electronics,Wallet
+159007,Aisha Reddy,41.0,M,133.42,,Hyderabad,Beauty,Cash
+187456,Neha Chatterjee,13.0,,76.42,2025-04-25,Pune,Books,Cash
+192097,Sneha Banerjee,43.0, m ,121.48,09/15/2024,Kolkata,Beauty,Wallet
+144655,Aarav Joshi,53.0,Male,77.68,2025-11-18,Kolkata,Electronics,Card
+183974,Aarav Mehta,44.0,male,73.91,2025-03-23,Bengaluru,Grocery,Card
+141860,Sneha Nair,47.0, m ,252.9,2024/11/20,Delhi,Home,UPI
+152322,Sneha Banerjee,43.0,male,40.35,2024/12/02,Bengaluru,Grocery,Cash
+183345,Ananya Reddy,56.0,female,79.98,07/16/2024,Delhi,Electronics,Wallet
+109524,Sneha Nair,47.0,F,100.38,02/08/2024,Ahmedabad,Fashion,Card
+131592,Kavya Patel,22.0,F,68.34,08/29/2025,Kolkata,Beauty,NetBanking
+183267,Neha Mehta,21.0,female,129.59,2024-11-19,Pune,Electronics,Card
+174476,Rahul Banerjee,45.0,M,51.49,2025-09-25,Hyderabad,Electronics,Card
+165626,Aditi Mehta,50.0,M,31.66,03-Apr-2024,Delhi,Grocery,UPI
+115149,Sneha Khan,27.0,male,203.21,2025-04-08,Bengaluru,Fashion,Cash
+193782,Aarav Joshi,33.0,MALE,49.76,2024/06/25,Kolkata,Beauty,UPI
+184564,Aditi Chatterjee,28.0, f ,88.81,2024-07-23,Hyderabad,Grocery,NetBanking
+196937,Ananya Khan,42.0,FEMALE,48.77,2024/07/25,Hyderabad,Books,Card
+182942,Aarav Joshi,27.0,F,93.42,2024/10/27,Kolkata,Electronics,Cash
+106495,Aarav Singh,23.0,Male,43.5,2025/11/19,Bengaluru,Home,UPI
+173575,Ananya Patel,28.0,Male,190.1,21-Dec-2024,Hyderabad,Beauty,Cash
+149733,Rahul Chatterjee,34.0,Male,269.27,2024-02-02,Chennai,Books,UPI
+102211,Varun Patel,30.0,female,110.48,2024-06-21,Mumbai,Home,Card
+164248,Riya Singh,24.0,F,110.88,11/12/2025,Bengaluru,Books,UPI
+173694,Neha Desai,40.0, f ,31.16,09/28/2024,Mumbai,Beauty,NetBanking
+120236,Rahul Reddy,7.0,MALE,50.44,08/27/2024,Ahmedabad,Fashion,Wallet
+141840,Sneha Sharma,30.0,Female,126.97,2024-10-13,Jaipur,Books,Cash
+192011,Priya Nair,37.0,female,181.28,2024/03/04,Pune,Home,Card
+111847,Akash Malhotra,38.0,Male,70.86,2025/03/14,Hyderabad,Beauty,Cash
+187500,Rohan Joshi,47.0,Male,113.9,2024-11-08,Pune,Books,NetBanking
+196623,Aisha Patel,13.0, m ,73.21,2024-05-19,mumbai,Fashion,Card
+177947,  Riya Mehta  ,36.0,female,141.07,2024-05-07,Chennai,Fashion,Wallet
+157243,Sneha Khan,29.0, f ,47.29,2025/07/28,Bengaluru,Beauty,Cash
+171705,Diya Iyer,40.0,male,88.69,10/21/2025,Pune,Books,Card
+172341,Sneha Iyer,29.0, m ,77.91,2024-09-16,Mumbai,Fashion,UPI
+123855,Akash Iyer,35.0, f ,64.78,2024-10-08,delhi,Books,Cash
+178558,Varun Khan,32.0,Female,229.47,12/12/2025,Kolkata,Grocery,UPI
+114820,Varun Joshi,35.0,Male,63.61,27-Nov-2025,Chennai,Beauty,Cash
+115586,Sneha Malhotra,43.0, m ,32.32,31-Dec-2025,Mumbai,Fashion,NetBanking
+159938,Riya Gupta,21.0,F,38.9,2025/07/04,Ahmedabad,Books,UPI
+140638,Meera Malhotra,43.0,female,65.1,14-May-2024,Bengaluru,Electronics,Cash
+178688,Diya Patel,36.0,male,165.03,2025/02/18,Jaipur,Grocery,Cash
+184856,Saanvi Khan,48.0,F,43.84,31-Dec-2025,Ahmedabad,Fashion,NetBanking
+121913,Riya Joshi,17.0,male,81.5,2024-02-18,Kolkata,Fashion,Cash
+116939,Ishaan Nair,42.0,FEMALE,49.9,2024/08/15,Pune,Books,NetBanking
+109446,Varun Desai,27.0,Male,32.05,09/27/2025,Chennai,Home,Card
+127929,Arjun Malhotra,21.0,FEMALE,48.73,23-Jan-2024,Hyderabad,Grocery,Wallet
+168647,Kavya Mehta,18.0,F,46.83,2025-06-27,Mumbai,Beauty,Card
+145891,Arjun Malhotra,26.0, m ,47.24,28-Jun-2024,Jaipur,Electronics,NetBanking
+105196,Kabir Chatterjee,150.0,Male,62.65,2025-08-27,Pune,Fashion,UPI
+128227,Riya Mehta,49.0,female,93.76,02-Oct-2024, Delhi ,Electronics,Cash
+174673,Diya Reddy,45.0,MALE,149.09,14-Dec-2024,Delhi,Beauty,Wallet
+179684,Diya Malhotra,34.0,Female,112.92,09/01/2024,Delhi,Fashion,NetBanking
+150560,Akash Kapoor,40.0,F,52.73,04/13/2024,Jaipur,Books,Wallet
+112183,Kabir Gupta,40.0,F,90.19,20-Oct-2025,Chennai,Grocery,UPI
+191894,Meera Iyer,31.0,Male,47.81,2025/04/04,Pune,Home,Cash
+163397,  Kavya Desai  ,21.0,Female,53.7,,Chennai,Electronics,UPI
+101393,Arjun Sharma,42.0, f ,161.67,08/21/2025,Pune,Electronics,UPI
+184169,Saanvi Joshi,39.0,male,38.41,2025-05-21,Delhi,Beauty,Wallet
+199910,Arjun Mehta,31.0, f ,56.88,11/12/2025,Delhi,Books,Wallet
+183225,Aisha Sharma,16.0,female,257.78,2025-01-31,Kolkata,Grocery,Wallet
+196321,Priya Reddy,43.0,M,56.88,2024-09-13,Hyderabad,Grocery,Cash
+180096,Riya Reddy,45.0,female,30.64,2025-06-07,Bengaluru,Fashion,UPI
+150835,Ananya Patel,7.0,Female,90.36,2024-01-08,Bengaluru,Grocery,Cash
+130470,Priya Nair,47.0,M,70.63,11/03/2024,Ahmedabad,Beauty,NetBanking
+115521,Saanvi Sharma,41.0, f ,93.95,2025-10-31,Jaipur,Beauty,Cash
+143361,Arjun Joshi,38.0,F,72.02,2024-08-21,Ahmedabad,Grocery,NetBanking
+101230,Rohan Joshi,30.0,male,28.53,28-Nov-2024,Pune,Home,Card
+133823,Neha Desai,52.0,Female,113.62,11/13/2025,Delhi,Electronics,Cash
+189808,Diya Patel,18.0, f ,27.92,2025/09/01,Bengaluru,Grocery,Card
+197562,Rohan Singh,35.0,FEMALE,107.54,12/25/2025,Kolkata,Fashion,UPI
+104478,Priya Desai,44.0,male,57.09,2025/04/02,Jaipur,Beauty,Cash
+105338,Neha Singh,17.0, m ,16.75,2025/08/20,Pune,Books,NetBanking
+135452,Ishaan Kapoor,33.0,Male,43.4,2024-05-20,Chennai,Books,UPI
+170052,Kabir Kapoor,32.0,female,33.32,2025-13-40,Mumbai,Home,NetBanking
+116697,Ishaan Joshi,49.0,,69.98,2024/11/15,Delhi,Grocery,Cash
+196930,Priya Chatterjee,16.0,MALE,87.47,04-Aug-2025,Mumbai,Fashion,Card
+153983,Ananya Chatterjee,37.0,male,101.3,2025-02-24,Chennai,Electronics,UPI
+186431,Rahul Patel,, m ,34.3,2024-02-01,Hyderabad,Fashion,NetBanking
+161630,Diya Gupta,34.0,female,23.45,02/04/2025,Ahmedabad,Electronics,NetBanking
+158971,Rahul Mehta,20.0,MALE,82.08,23-Aug-2025,Jaipur,Home,Cash
+122559,Aditi Nair,36.0,F,79.96,2025-07-27,Jaipur,Beauty,UPI
+159368,Kabir Banerjee,14.0, m ,66.2,2024/01/18,Delhi,Books,UPI
+110340,Neha Chatterjee,33.0,female,8968.130000000001,2024/10/03,Pune,Books,Cash
+180825,Varun Banerjee,29.0, f ,80.11,23-Sep-2025,Kolkata,Electronics,Wallet
+178606,Saanvi Khan,22.0,FEMALE,168.98,01-Apr-2024,Mumbai,Grocery,NetBanking
+177029,Aisha Reddy,35.0,,46.55,03/11/2024,Chennai,Grocery,Card
+197515,Sahil Kapoor,36.0,male,57.78,02/27/2024,KOLKATA,Home,Card
+184633,Rohan Banerjee,47.0,MALE,109.21,2024/01/11,Kolkata,Grocery,NetBanking
+170403,Varun Sharma,37.0,female,38.25,2025/06/18,Chennai,Books,Wallet
+150104,Aarav Reddy,37.0,FEMALE,142.95,02-Dec-2024,Jaipur,Beauty,Card
+117671,Priya Reddy,34.0, f ,60.51,09-Jul-2024,Ahmedabad,Beauty,UPI
+114617,Riya Sharma,27.0,male,68.32,08-Dec-2024,Kolkata,Books,Wallet
+118254,Sahil Chatterjee,51.0,MALE,31.55,2025/01/01,Chennai,Home,NetBanking
+115153,Diya Reddy,38.0,M,60.37,11/22/2024,Jaipur,Grocery,Cash
+140878,Varun Reddy,42.0, m ,84.78,2025-05-03,Mumbai,Electronics,NetBanking
+170957,Ananya Joshi,150.0,MALE,113.5,2025-03-13,Chennai,Home,NetBanking
+163483,Meera Reddy,10.0,FEMALE,136.59,01/24/2025,ahmedabad,Beauty,Card
+173898,Akash Nair,41.0,M,98.58,16-Apr-2024,Mumbai,Grocery,Wallet
+171776,Ishaan Mehta,6.0, f ,64.69,2025-02-05,Chennai,Fashion,Wallet
+198004,Aditi Patel,24.0,FEMALE,65.98,2024-12-08, Jaipur ,Electronics,Cash
+169970,Rohan Singh,50.0,female,158.26,2025-03-16,Mumbai,Home,Cash
+178408,Kavya Desai,33.0, f ,86.03,2025/04/21,Jaipur,Fashion,UPI
+138747,Ishaan Patel,35.0,M,99.84,2024-05-05,Mumbai,Books,Card
+194884,Aditi Joshi,44.0,F,181.85,2024-02-24, Chennai ,Home,NetBanking
+107634,Diya Khan,42.0,F,21.79,2024-08-17,Kolkata,Home,NetBanking
+155501,Priya Desai,24.0,Male,52.73,08/18/2025,Ahmedabad,Fashion,NetBanking
+144116,Ishaan Mehta,22.0, m ,186.94,16-Apr-2025,Jaipur,Electronics,UPI
+130134,Aisha Khan,31.0, f ,167.78,2025/03/18,Hyderabad,Home,UPI
+143383,Diya Reddy,49.0,FEMALE,117.49,24-Aug-2025,Chennai,Grocery,Card
+129359,Sneha Banerjee,35.0,Female,50.56,2025/10/31,Hyderabad,Home,UPI
+147570,Akash Reddy,27.0,FEMALE,17.52,30-Mar-2024,Mumbai,Beauty,UPI
+153219,Varun Gupta,37.0,F,37.46,06-Apr-2024,Ahmedabad,Books,Card
+131373,Sneha Kapoor,28.0,female,74.49,2024-04-28,Kolkata,Books,Cash
+123876,Neha Reddy,38.0,Female,236.73,2025-05-25,Jaipur,Home,UPI
+102280,Aisha Khan,28.0,Male,91.56,2024/08/30,Jaipur,Books,Cash
+166329,Aarav Gupta,28.0,M,83.46,2025/09/14,Mumbai,Home,NetBanking
+153076,  Aarav Sharma  ,34.0,female,93.24,17-May-2025,Pune,Beauty,Card
+113979,Neha Banerjee,38.0,F,49.97,27-Oct-2025,Hyderabad,Books,Card
+177676,Aisha Banerjee,39.0,female,24.33,2025-01-01,Jaipur,Fashion,Cash
+184085,Riya Desai,38.0, f ,48.82,21-Mar-2024,Delhi,Beauty,NetBanking
+133019,Riya Reddy,26.0,female,56.57,30-Apr-2024,Ahmedabad,Beauty,Cash
+180088,Meera Nair,50.0,F,36.39,2024/08/11,Chennai,Fashion,Card
+107919,Sahil Khan,41.0, f ,62.34,2024-09-02,Kolkata,Electronics,Wallet
+103726,Varun Desai,39.0,MALE,125.97,2025/07/11,Hyderabad,Fashion,Card
+146738,Ananya Gupta,27.0,Female,50.75,10-Oct-2024,Hyderabad,Beauty,NetBanking
+147592,Ananya Mehta,59.0,F,99.83,2024-04-26,Delhi,Grocery,NetBanking
+115428,Rohan Kapoor,15.0,female,101.88,07-May-2025, Chennai ,Home,Cash
+178262,Aditi Desai,28.0,Female,135.5,2024/07/05,Ahmedabad,Electronics,NetBanking
+157801,Varun Chatterjee,29.0,female,107.34,2024-02-20,Bengaluru,Books,Wallet
+177201,Priya Patel,,MALE,31.34,2024-07-21,Hyderabad,Electronics,Cash
+161245,Varun Iyer,29.0,F,66.6,2025/01/02,Jaipur,Books,Card
+144568,Ananya Reddy,49.0, m ,53.98,01/13/2024,Ahmedabad,Books,UPI
+116460,Neha Nair,32.0, m ,66.04,2024/09/08,Pune,Grocery,Cash
+108764,Priya Joshi,16.0,female,86.13,2024/07/07,Bengaluru,Home,Cash
+176864,Ishaan Kapoor,30.0, m ,49.71,09-Sep-2024,Hyderabad,Fashion,NetBanking
+180148,Arjun Singh,16.0,F,225.97,2025-05-25,Chennai,Fashion,UPI
+100785,Varun Mehta,34.0, f ,60.84,09/29/2025,Delhi,Electronics,Cash
+108625,Priya Banerjee,20.0,Male,33.57,2024-12-13,Bengaluru,Grocery,NetBanking
+192512,Saanvi Nair,19.0,F,50.95,2025/07/27,Jaipur,Fashion,Wallet
+148858,Kabir Gupta,49.0,F,77.92,05-Jul-2024,Chennai,Beauty,UPI
+197146,Rahul Nair,47.0,M,44.82,09/18/2025,Ahmedabad,Books,Card
+154282,Priya Malhotra,43.0,FEMALE,73.71,2025/03/04,Delhi,Beauty,UPI
+129091,Aisha Singh,44.0,male,70.48,2024-04-17,Ahmedabad,Electronics,Cash
+138508,Rahul Banerjee,45.0,Male,54.44,2024-03-21,Jaipur,Books,Cash
+161664,Saanvi Kapoor,30.0,male,85.76,25-Dec-2025,Jaipur,Beauty,NetBanking
+105830,Sahil Joshi,48.0, m ,59.28,06/21/2024,Jaipur,Fashion,Cash
+185508,Saanvi Kapoor,31.0, f ,70.21,2025-03-21,Bengaluru,Fashion,Cash
+151555,Kavya Desai,48.0,M,125.93,2025/09/28,Ahmedabad,Beauty,UPI
+104015,Rohan Gupta,44.0, f ,38.35,24-Mar-2025,pune,Electronics,Wallet
+175989,Meera Patel,42.0,MALE,69.79,2024/11/21,Hyderabad,Fashion,Wallet
+143509,Sneha Reddy,40.0,Female,41.89,06/26/2025,Pune,Home,Cash
+111921,  Aisha Iyer  ,49.0,F,157.87,2025-07-15,Ahmedabad,Beauty,Cash
+127654,Sneha Desai,44.0,MALE,59.78,2025/11/14,Mumbai,Books,Card
+173832,Sahil Malhotra,36.0,Female,48.78,2024-06-04,Hyderabad,Home,Wallet
+131032,Arjun Kapoor,15.0,F,71.76,2025-10-23,Chennai,Books,Cash
+151770,Priya Reddy,33.0,MALE,60.53,2025-06-18,Kolkata,Fashion,UPI
+132067,Aisha Iyer,35.0, m ,77.87,08-Apr-2024,Delhi,Beauty,Wallet
+145038,Aisha Reddy,21.0,M,82.06,2025-04-19,Pune,Books,Wallet
+168072,Aisha Singh,58.0,F,64.39,2025-06-22,Delhi,Beauty,NetBanking
+154490,Aarav Khan,43.0,,52.85,2024-09-09,bengaluru,Home,Card
+109044,Sneha Joshi,29.0, f ,57.46,2024-04-24,Jaipur,Fashion,Wallet
+114389,Sahil Mehta,37.0,female,71.49,22-Sep-2024,Kolkata,Fashion,Wallet
+111549,Aisha Nair,27.0,female,40.1,01/05/2024,Delhi,Electronics,Wallet
+168574,Meera Sharma,32.0,FEMALE,13.08,21-Nov-2025,Chennai,Fashion,Card
+127675,Kabir Desai,31.0,MALE,66.98,2025-06-27,Bengaluru,Fashion,UPI
+146187,Diya Kapoor,16.0,F,92.34,2024/08/11,Pune,Fashion,Card
+108444,Varun Joshi,, f ,82.97,10-Jun-2025,Delhi,Electronics,Card
+100542,Priya Reddy,41.0,Male,121.06,05/09/2025,Bengaluru,Grocery,Wallet
+195993,Aarav Singh,51.0,FEMALE,52.36,2025/10/31,Ahmedabad,Home,NetBanking
+165191,Diya Chatterjee,23.0,F,17.16,03/08/2024,Kolkata,Beauty,Card
+192045,Saanvi Mehta,44.0, f ,88.83,2024-05-12,Hyderabad,Home,NetBanking
+143431,Diya Mehta,38.0,MALE,54.17,2024-05-30,Delhi,Books,Cash
+157172,Ananya Joshi,45.0,MALE,68.6,10-Jul-2024,Mumbai,Grocery,NetBanking
+126646,Meera Sharma,25.0,M,331.03,06/24/2025,Ahmedabad,Grocery,UPI
+157123,Varun Malhotra,22.0,F,69.66,2024/04/23,Delhi,Home,Wallet
+172968,Neha Reddy,31.0,female,81.33,2025/09/05,Hyderabad,Books,Cash
+112811,Kavya Mehta,21.0,male,61.77,2024-10-30,Chennai,Books,UPI
+176499,Priya Chatterjee,37.0,Female,65.52,2024-08-02,Mumbai,Beauty,UPI
+161464,Meera Singh,31.0,MALE,78.58,2025-01-30,Mumbai,Home,Wallet
+114452,Aditi Mehta,46.0, f ,28.34,12/21/2025,Chennai,Beauty,Cash
+144518,Sneha Chatterjee,26.0,MALE,53.19,02/08/2025,Bengaluru,Beauty,Wallet
+158715,Priya Mehta,27.0,FEMALE,92.83,25-Aug-2025,Bengaluru,Beauty,NetBanking
+168370,Kabir Singh,34.0,female,115.82,2024-03-08,Bengaluru,Electronics,Cash
+156874,Kavya Gupta,40.0,Female,136.98,2025/12/04,Delhi,Beauty,Wallet
+132749,Sahil Mehta,41.0,M,45.01,04/07/2025,Mumbai,Books,NetBanking
+132308,Aisha Nair,34.0, f ,150.41,11/12/2024,Hyderabad,Fashion,UPI
+193805,Priya Mehta,64.0,Male,76.98,21-Sep-2025,Chennai,Beauty,Cash
+182629,Kabir Patel,36.0,female,49.54,07-Apr-2025,Jaipur,Beauty,UPI
+169087,Akash Mehta,13.0,male,55.32,2025-10-04,Bengaluru,Grocery,Card
+148819,Kabir Banerjee,42.0,MALE,61.58,28-Mar-2025,Delhi,Beauty,Cash
+189836,Ananya Singh,17.0,Male,63.51,2024/07/24,Jaipur,Beauty,Cash
+147413,Diya Desai,25.0,Male,57.66,2025-08-05,Chennai,Home,Card
+168609,Aditi Sharma,32.0,Male,219.13,05/05/2025,Ahmedabad,Beauty,Wallet
+106655,Aarav Nair,34.0,F,62.87,05/17/2024,Mumbai,Home,Card
+122965,Neha Sharma,26.0,female,111.11,16-Apr-2025,Jaipur,Grocery,Cash
+197069,  Akash Desai  ,, f ,67.3,04-Jan-2024,Kolkata,Books,NetBanking
+154125,Ishaan Chatterjee,38.0,F,88.02,10-Dec-2025,Bengaluru,Home,UPI
+155703,Sahil Chatterjee,47.0,M,131.48,2024/10/23,Ahmedabad,Electronics,Wallet
+117599,Ishaan Patel,50.0,MALE,354.82,10/02/2024,Hyderabad,Fashion,Cash
+109004,Priya Kapoor,,FEMALE,76.75,11-Apr-2024,Chennai,Grocery,Card
+151322,Ishaan Reddy,39.0,M,125.48,2025-09-26,Pune,Fashion,Wallet
+174601,Ananya Joshi,42.0,F,148.37,2024/07/14,Hyderabad,Books,UPI
+167791,Rahul Kapoor,9.0,male,76.21,12/11/2025,Bengaluru,Home,Wallet
+154914,Kabir Chatterjee,30.0, f ,54.05,2025/10/07,Delhi,Electronics,Card
+105723,Neha Kapoor,45.0,Male,55.09,2025-06-08,Pune,Home,Cash
+110527,Sneha Joshi,40.0,M,115.01,30-Aug-2024,Ahmedabad,Grocery,Wallet
+118353,Sahil Iyer,43.0,FEMALE,89.68,2024-02-04,Bengaluru,Home,Card
+128793,Akash Chatterjee,37.0,Male,72.02,27-Mar-2025,Bengaluru,Electronics,NetBanking
+149070,Saanvi Kapoor,22.0,male,58.81,25-Dec-2025,Pune,Books,Card
+120826,Sahil Reddy,25.0,F,73.55,06-Jun-2024,Pune,Beauty,Wallet
+113210,Riya Desai,37.0,M,18.02,06/29/2025,Jaipur,Beauty,NetBanking
+130595,Varun Chatterjee,58.0,male,91.7,27-Sep-2025,Hyderabad,Electronics,UPI
+140241,Aditi Chatterjee,10.0, f ,104.49,07/01/2024,jaipur,Beauty,Card
+131538,Kavya Mehta,28.0,male,58.3,06/16/2024,Delhi,Home,Wallet
+192756,Rahul Mehta,47.0,female,34.17,2025-03-12,Mumbai,Beauty,UPI
+103605,Akash Chatterjee,45.0,F,,02/15/2025,Delhi,Home,Cash
+111598,Neha Kapoor,19.0,FEMALE,125.56,2025/06/10,Bengaluru,Home,Wallet
+117677,Arjun Desai,33.0,Female,139.68,24-Dec-2024,Pune,Grocery,Card
+182763,Aarav Sharma,51.0,female,50.34,04-Feb-2024,bengaluru,Grocery,Wallet
+165243,Rohan Chatterjee,26.0,,91.33,02/29/2024,Chennai,Beauty,Wallet
+188629,Sahil Mehta,41.0,F,21.94,25-Mar-2025,Hyderabad,Home,UPI
+193302,Aditi Gupta,59.0,Female,86.82,2025-11-10,Bengaluru,Books,Card
+131621,Ananya Kapoor,51.0,M,56.15,2024/11/13,Jaipur,Electronics,UPI
+183798,Rohan Patel,27.0,Male,240.91,12/23/2024,Bengaluru,Grocery,Wallet
+137115,Aarav Iyer,48.0, f ,69.95,2024/08/02,Mumbai,Home,Cash
+176253,Riya Iyer,26.0,M,69.57,2025/10/31,Bengaluru,Home,UPI
+195969,Meera Chatterjee,32.0,FEMALE,46.35,10/11/2024,Jaipur,Fashion,Cash
+144267,Aisha Joshi,48.0, m ,51.03,2025-02-02,Pune,Beauty,NetBanking
+185113,Arjun Gupta,23.0,Female,52.17,,Hyderabad,Fashion,Card
+186749,Diya Iyer,32.0,Male,50.12,16-Sep-2024,Hyderabad,Home,Cash
+178743,Sneha Reddy,35.0,F,31.24,13-May-2024,Hyderabad,Beauty,Wallet
+105165,Meera Singh,53.0,M,49.12,2025-09-13,Hyderabad,Books,UPI
+110167,Priya Banerjee,22.0,female,60.69,2025-12-03,Jaipur,Electronics,Cash
+124628,Ananya Malhotra,43.0,MALE,116.16,2024/07/23,Bengaluru,Fashion,Wallet
+140918,Saanvi Reddy,6.0,male,35.16,2025/06/15,Jaipur,Home,NetBanking
+149215,Ishaan Mehta,35.0,Male,86.32,27-Aug-2024,Kolkata,Fashion,Wallet
+191765,Kabir Joshi,37.0,Male,46.46,14-Jan-2024,Kolkata,Electronics,NetBanking
+172185,Kavya Iyer,41.0,male,69.99,07-Dec-2024,Bengaluru,Grocery,Cash
+179924,Sahil Reddy,13.0,male,118.83,2024-12-08,Bengaluru,Electronics,UPI
+141836,Akash Patel,7.0,MALE,131.78,12/17/2025,Mumbai,Beauty,UPI
+178072,Ananya Mehta,18.0,female,51.75,2024/11/25,Kolkata,Beauty,Card
+180866,Aisha Malhotra,30.0,female,215.42,03-Apr-2024,Hyderabad,Grocery,NetBanking
+117129,Akash Joshi,23.0,MALE,109.83,03-May-2024,Bengaluru,Beauty,Card
+100736,Akash Iyer,27.0,male,60.74,2024/02/08,Delhi,Grocery,Card
+169426,Varun Kapoor,48.0,F,33.72,11/26/2025,Delhi,Fashion,Card
+150632,  Kavya Reddy  ,22.0,male,139.21,08-Oct-2025,Jaipur,Grocery,Cash
+181998,Meera Khan,37.0,MALE,74.7,2025-06-12,Kolkata,Fashion,Cash
+168938,Saanvi Singh,47.0, m ,168.32,21-Jun-2025,Jaipur,Grocery,NetBanking
+196831,Varun Malhotra,20.0,,117.38,2025/03/27,hyderabad,Beauty,UPI
+163621,Arjun Joshi,25.0,MALE,80.1,10/31/2025,Jaipur,Beauty,Card
+111453,Kavya Mehta,22.0,female,51.67,2024-10-22,Bengaluru,Beauty,UPI
+146672,Varun Desai,21.0,female,100.95,10/08/2024,Mumbai,Electronics,UPI
+128138,Meera Khan,25.0, f ,90.63,08/07/2025,Chennai,Beauty,Card
+197182,Diya Banerjee,36.0,male,70.44,11-Mar-2025,Jaipur,Fashion,UPI
+121762,Saanvi Iyer,44.0,male,51.56,2024/07/10,Ahmedabad,Beauty,Card
+196917,Riya Joshi,38.0,Male,136.62,2025-13-40,Bengaluru,Grocery,Card
+107246,Saanvi Mehta,39.0,MALE,43.83,23-Jan-2024,Chennai,Books,UPI
+115521,Saanvi Sharma,41.0, f ,93.95,2025-10-31,Jaipur,Beauty,Cash
+127096,Diya Singh,48.0,Male,74.99,2024/01/30,Ahmedabad,Electronics,UPI
+120146,Riya Kapoor,39.0,female,139.97,,Bengaluru,Fashion,Cash
+162331,Rohan Chatterjee,39.0,Male,51.54,2025/09/27,Jaipur,Home,Wallet
+185829,Sneha Banerjee,26.0, m ,72.99,20-Nov-2025,Pune,Beauty,NetBanking
+149916,Aditi Iyer,25.0,male,92.15,2025-08-13,Bengaluru,Beauty,Cash
+165258,Aarav Malhotra,63.0,MALE,93.2,19-Jan-2024,Delhi,Beauty,Cash
+132986,Rohan Nair,18.0, f ,47.71,2024/08/09,Kolkata,Books,NetBanking
+189616,Sahil Malhotra,23.0,M,74.12,31-Dec-2025,Mumbai,Beauty,Card
+194906,Aarav Singh,18.0,male,178.31,11/27/2024,Pune,Home,Wallet
+141626,Ishaan Malhotra,20.0,,87.47,04-Apr-2024,Pune,Grocery,Wallet
+141688,Aarav Malhotra,44.0,Male,202.7,2025/08/04,Mumbai,Electronics,Card
+166913,Meera Mehta,48.0,male,65.18,2025/06/24,Bengaluru,Grocery,NetBanking
+112792,Neha Singh,,Female,54.57,2024/10/29,CHENNAI,Grocery,NetBanking
+129999,Kabir Sharma,41.0,female,118.78,2024/05/10,Kolkata,Home,UPI
+183369,Rohan Desai,37.0,female,220.31,2025/04/13,Bengaluru,Fashion,NetBanking
+143891,Rahul Nair,38.0,MALE,185.43,02-Sep-2024,Mumbai,Home,Card
+101796,Neha Singh,32.0, f ,45.75,09/12/2025,hyderabad,Home,NetBanking
+185567,Ishaan Khan,20.0,male,164.02,2025-12-13,Chennai,Home,UPI
+192779,Arjun Malhotra,33.0, f ,106.32,2025/11/25,Jaipur,Books,Wallet
+167084,Riya Gupta,42.0,Male,52.59,11-Feb-2024,Mumbai,Home,Wallet
+141156,Arjun Chatterjee,16.0,Female,43.42,2025-02-06,Hyderabad,Books,Wallet
+180310,Arjun Chatterjee,51.0, m ,50.77,2024-01-18,Bengaluru,Home,UPI
+111058,Kavya Khan,62.0,Male,53.91,2025/05/05,Ahmedabad,Books,Cash
+176514,Aisha Nair,30.0, f ,61.8,2024/03/11,Chennai,Beauty,NetBanking
+167927,Diya Sharma,44.0,male,54.14,11/28/2024,Hyderabad,Electronics,NetBanking
+123393,Rohan Desai,54.0,M,69.14,2024/05/21,Hyderabad,Beauty,NetBanking
+103469,Meera Patel,7.0,MALE,220.73,09/17/2024,Delhi,Electronics,NetBanking
+173053,Meera Banerjee,35.0,Male,120.89,26-Nov-2024,Pune,Grocery,Wallet
+127807,Diya Nair,57.0,FEMALE,137.21,2024-08-09,MUMBAI,Beauty,NetBanking
+143790,Diya Malhotra,22.0,male,80.84,2025-01-14,Bengaluru,Books,NetBanking
+128815,  Arjun Patel  ,50.0,FEMALE,30.19,08-Oct-2025,Bengaluru,Beauty,Card
+118070,Riya Gupta,24.0,M,98.05,17-Apr-2024,Ahmedabad,Fashion,Wallet
+141911,Aditi Banerjee,9.0,M,126.77,03/03/2024,Chennai,Home,Card
+123021,Akash Joshi,12.0,F,130.95,2025-11-02,Chennai,Fashion,Card
+116621,Aisha Khan,38.0,FEMALE,60.21,02/06/2025,Chennai,Fashion,Card
+147109,Ananya Chatterjee,18.0,male,0.0,2024/10/01,Pune,Electronics,Card
+145619,Aarav Khan,43.0, m ,81.38,27-Oct-2024,Hyderabad,Fashion,NetBanking
+196698,Ananya Nair,27.0,F,58.11,04/07/2024,Pune,Electronics,Wallet
+140852,Saanvi Chatterjee,-5.0,Female,160.94,10-Apr-2024,Ahmedabad,Grocery,Cash
+135086,Aditi Khan,13.0,MALE,49.81,07/14/2024,Pune,Books,Cash
+111800,Varun Joshi,39.0,male,23.99,2025/08/10,Bengaluru,Fashion,UPI
+185757,Aisha Joshi,,Male,77.76,02/16/2024,Pune,Electronics,NetBanking
+108272,Sahil Mehta,36.0,Female,159.92,2025/07/11,Kolkata,Grocery,NetBanking
+133156,Aarav Kapoor,55.0,MALE,76.79,24-Mar-2025,Jaipur,Home,Wallet
+199802,Sahil Sharma,44.0, m ,57.05,04-Aug-2024,Hyderabad,Home,UPI
+165442,Arjun Banerjee,50.0,MALE,89.67,26-Jun-2024, Jaipur ,Grocery,UPI
+169632,Kabir Chatterjee,57.0,MALE,72.54,2025-01-07,Jaipur,Electronics,Wallet
+149506,Varun Sharma,29.0,female,236.52,2025-12-29,Mumbai,Fashion,Card
+108086,Diya Joshi,,M,0.0,2024-02-19, Bengaluru ,Home,Cash
+175748,Sahil Banerjee,24.0, f ,97.07,06/26/2025,Hyderabad,Fashion,NetBanking
+167765,Rohan Nair,28.0, m ,145.45,13-Apr-2024,Pune,Electronics,NetBanking
+172258,Diya Mehta,43.0,Female,69.9,2025-12-11,Ahmedabad,Fashion,Card
+163707,Diya Desai,26.0,female,46.17,07/31/2024,mumbai,Fashion,Wallet
+114513,Kabir Banerjee,27.0, m ,33.84,11/17/2024,Pune,Books,Wallet
+147817,Riya Malhotra,41.0,MALE,31.31,02-Jun-2025,Mumbai,Beauty,UPI
+145893,Diya Chatterjee,43.0,M,145.81,2024-12-13,Hyderabad,Electronics,Cash
+163471,Priya Khan,30.0,male,128.95,2024-03-30,Mumbai,Fashion,Cash
+129687,Priya Kapoor,36.0,female,56.85,2024/05/31,Jaipur,Electronics,Cash
+132041,Arjun Kapoor,30.0,,172.59,2025/04/03,Pune,Books,UPI
+101209,Aditi Kapoor,50.0,Female,99.33,07/27/2024,Chennai,Home,NetBanking
+103237,Akash Khan,42.0,Male,74.18,07/14/2025,Pune,Electronics,Wallet
+167123,Rohan Patel,35.0, m ,47.96,2024-11-09,Kolkata,Books,Card
+153754,Aditi Patel,,,44.65,2025-04-07,Pune,Electronics,Card
+190260,Kabir Patel,37.0, f ,179.94,09/26/2024,Mumbai,Grocery,Cash
+191634,Aditi Nair,36.0,M,119.64,2024-04-03,Hyderabad,Beauty,Card
+125749,Saanvi Patel,15.0,male,98.98,21-Jul-2024,Mumbai,Beauty,Cash
+196318,Kavya Iyer,38.0,M,27.96,2025-02-01,Ahmedabad,Electronics,UPI
+165012,Sahil Desai,30.0, m ,111.83,04/29/2025,Ahmedabad,Grocery,NetBanking
+114843,Neha Mehta,27.0,FEMALE,108.29,03/25/2025,Mumbai,Grocery,Cash
+160417,Neha Malhotra,32.0,MALE,91.26,2024-12-04,Kolkata,Grocery,Card
+184940,Sahil Iyer,36.0,MALE,32.91,25-Aug-2024,Chennai,Books,UPI
+109340,Sneha Sharma,17.0,F,46.69,2024-06-23,Mumbai,Electronics,UPI
+106764,Neha Desai,32.0,MALE,103.14,03-Apr-2024,Chennai,Home,Card
+119697,Arjun Patel,39.0, f ,50.78,04/05/2024,Mumbai,Books,Cash
+123666,Rahul Iyer,19.0, f ,63.8,2025-08-21,Hyderabad,Beauty,Wallet
+134686,Ishaan Mehta,39.0,Female,139.34,2025-13-40,Pune,Beauty,Cash
+180834,Sneha Desai,32.0,female,42.1,2024-09-10,Ahmedabad,Home,Wallet
+130094,Meera Sharma,47.0,Male,72.21,05/13/2025,Jaipur,Books,NetBanking
+111889,Neha Joshi,12.0,Male,22.56,2025/06/22,Delhi,Books,Wallet
+155564,Akash Malhotra,33.0,female,99.58,2025/09/27,Ahmedabad,Home,Card
+179511,Sahil Chatterjee,22.0,Male,85.28,05/05/2024,Kolkata,Home,Wallet
+101952,Varun Desai,43.0,Female,159.86,2025-04-25,Jaipur,Home,Card
+105302,Rahul Malhotra,48.0,Male,176.97,2024-05-11,Bengaluru,Fashion,UPI
+151422,Neha Gupta,29.0, f ,39.37,20-May-2024,Hyderabad,Electronics,Wallet
+161437,Neha Joshi,44.0, m ,100.19,2024-08-16,Chennai,Grocery,Card
+137365,Kabir Singh,43.0, m ,119.3,01/31/2024,Kolkata,Books,Cash
+133363,Aditi Patel,34.0, f ,115.27,2025/05/07,Delhi,Grocery,NetBanking
+180096,Riya Reddy,45.0,female,30.64,2025-06-07,Bengaluru,Fashion,UPI
+175851,Riya Patel,34.0,FEMALE,144.91,2025/10/01,Ahmedabad,Beauty,NetBanking
+130192,Kavya Reddy,35.0,F,73.12,2025-10-04,Hyderabad,Electronics,NetBanking
+158079,Aisha Desai,39.0,F,114.37,09/04/2025,Chennai,Grocery,Wallet
+172699,Neha Reddy,33.0, m ,43.76,11-Apr-2025,Pune,Home,Cash
+196049,Varun Desai,40.0,male,64.72,2025-04-26,Pune,Beauty,Card
+117427,Aditi Nair,47.0,FEMALE,68.42,10/30/2024,Chennai,Fashion,Cash
+145856,Meera Reddy,21.0,F,28.47,07/28/2024,MUMBAI,Books,Cash
+146598,Ananya Malhotra,42.0,F,93.18,2025/03/08,Delhi,Fashion,Card
+109092,Aisha Chatterjee,53.0,Male,,22-Oct-2024,Jaipur,Books,NetBanking
+117518,Meera Sharma,25.0, f ,60.15,24-Nov-2025,Jaipur,Electronics,UPI
+179522,Ananya Patel,22.0, f ,84.68,10-Apr-2024,Bengaluru,Books,Card
+136751,Neha Sharma,22.0,FEMALE,50.2,13-Jan-2025,Ahmedabad,Fashion,Card
+143389,Aditi Malhotra,46.0,MALE,38.56,04/16/2025,Delhi,Beauty,Card
+167112,Ishaan Khan,27.0,female,57.11,25-Jul-2024,Hyderabad,Grocery,Card
+173661,Varun Joshi,33.0, f ,68.53,02-Jun-2025,Ahmedabad,Electronics,UPI
+103191,Ishaan Patel,38.0,male,59.79,2025/07/03,Hyderabad,Home,Wallet
+172161,Kabir Reddy,38.0,F,92.79,2025/10/14,Delhi,Electronics,NetBanking
+147413,Diya Desai,25.0,Male,57.66,2025-08-05,Chennai,Home,Card
+158830,Riya Banerjee,66.0,male,58.84,,Jaipur,Home,Wallet
+143207,Kabir Reddy,14.0,male,120.03,2024/11/16,Kolkata,Home,UPI
+193604,Riya Kapoor,54.0, f ,92.2,16-Nov-2024,Pune,Home,Card
+145389,Ananya Iyer,32.0,Female,111.3,29-Apr-2024,Kolkata,Grocery,UPI
+194885,Arjun Joshi,44.0,male,169.99,2025/05/14,Bengaluru,Electronics,Card
+181656,Diya Kapoor,47.0,Male,77.49,2025-07-20,Bengaluru,Electronics,Wallet
+145854,Akash Banerjee,58.0,FEMALE,-57.62,2024-05-08,Hyderabad,Grocery,NetBanking
+197340,Akash Banerjee,60.0,female,89.56,2024/02/29,Chennai,Electronics,UPI
+144654,Saanvi Iyer,38.0, m ,2825.04,04/19/2024,Ahmedabad,Beauty,Wallet
+113976,Varun Desai,54.0, m ,40.11,10-Feb-2024,jaipur,Fashion,NetBanking
+111372,Priya Joshi,35.0,male,38.11,2025-03-23,Hyderabad,Grocery,Cash
+102396,Diya Banerjee,29.0,female,50.92,2025/07/06,Mumbai,Home,Cash
+132836,Arjun Sharma,37.0,FEMALE,71.36,11/25/2024,Hyderabad,Fashion,UPI
+177210,Ishaan Chatterjee,33.0,FEMALE,45.66,02/19/2025,Chennai,Fashion,Cash
+173601,Sahil Kapoor,29.0, m ,95.04,19-Aug-2024,Delhi,Home,UPI
+157245,Diya Malhotra,28.0, m ,136.96,01-Oct-2024,Delhi,Fashion,Card
+152375,Rohan Reddy,13.0,M,56.69,2025/06/24,Mumbai,Grocery,UPI
+129535,Ananya Malhotra,-2.0,MALE,89.35,2024/09/13,Mumbai,Fashion,NetBanking
+170026,Saanvi Chatterjee,27.0, m ,46.99,2024/09/08,Chennai,Home,Wallet
+109469,Varun Reddy,27.0,male,48.73,01-Nov-2025,Ahmedabad,Home,NetBanking
+105014,Ishaan Iyer,42.0,male,74.02,06-Sep-2024,Chennai,Electronics,Cash
+178389,Diya Singh,33.0, f ,35.43,2025-06-04,Ahmedabad,Beauty,Cash
+131872,Priya Sharma,18.0,female,,2024/04/03,Jaipur,Electronics,Card
+106381,Riya Joshi,-5.0,F,246.99,09/04/2025,Kolkata,Fashion,UPI
+170903,Kavya Khan,,M,85.61,04/06/2024,Delhi,Books,Card
+110614,Priya Sharma,29.0,male,102.91,2024-07-19,Kolkata,Electronics,NetBanking
+155303,Akash Joshi,25.0,M,70.38,10/15/2024,Kolkata,Books,Card
+117312,Akash Desai,43.0,male,55.58,11/09/2024,Pune,Books,Card
+169737,Kabir Singh,21.0,MALE,57.72,2024-07-21,Chennai,Grocery,Wallet
+184612,Saanvi Iyer,45.0,F,77.29,2024-02-20,Kolkata,Beauty,Cash
+184011,Aisha Desai,23.0,female,56.35,01/10/2025,Jaipur,Grocery,Cash
+177432,Sahil Gupta,56.0,male,59.53,2024/07/01,Ahmedabad,Fashion,Cash
+128832,Aditi Kapoor,20.0,,99.75,2024-05-04,Chennai,Electronics,Wallet
+118149,Sneha Reddy,26.0, f ,97.09,2025-08-29,Pune,Grocery,UPI
+114022,Meera Gupta,48.0,Male,46.22,12/20/2025,Delhi,Beauty,UPI
+163449,Kavya Nair,36.0,female,70.59,2025/11/11,Bengaluru,Electronics,Wallet
+100707,Aisha Kapoor,39.0,male,89.97,2024/04/26,Pune,Beauty,NetBanking
+199665,Rohan Mehta,25.0,M,86.59,12-Sep-2025,Delhi,Grocery,NetBanking
+172332,Rohan Singh,20.0, m ,71.57,02/10/2024,Mumbai,Books,Cash
+131799,Priya Patel,30.0,M,-196.29,2024-11-19,Kolkata,Electronics,Wallet
+161154,Sahil Banerjee,6.0,F,3513.56,2025/10/17,Hyderabad,Grocery,UPI
+176422,Meera Patel,29.0,female,120.09,08/26/2025,Hyderabad,Fashion,Cash
+136720,Varun Chatterjee,28.0,male,44.36,2024/10/30,Delhi,Beauty,Wallet
+143130,Kavya Iyer,37.0, m ,45.4,2024-08-29,Delhi,Beauty,UPI
+119643,Rahul Khan,57.0,FEMALE,42.19,04/20/2025,Delhi,Books,UPI
+161267,Meera Singh,16.0,,132.01,16-Dec-2024,Mumbai,Fashion,Cash
+169812,Kabir Sharma,23.0, f ,44.94,2024-08-03,Bengaluru,Fashion,Cash
+109639,Riya Desai,63.0,MALE,,2025/10/09,Jaipur,Grocery,UPI
+143301,Aisha Kapoor,44.0,M,62.23,2025/01/20,Ahmedabad,Beauty,NetBanking
+113992,Aditi Nair,34.0,male,177.77,2025/06/27,Chennai,Grocery,Card
+185419,Kabir Gupta,25.0,MALE,72.93,04-Nov-2025,Delhi,Grocery,NetBanking
+159196,  Diya Reddy  ,24.0,male,77.97,07/27/2025,Mumbai,Electronics,Cash
+178413,Rahul Patel,37.0,male,51.1,2025-04-06,Ahmedabad,Books,UPI
+173823,Aarav Nair,27.0,F,71.79,2024-02-08,Bengaluru,Home,NetBanking
+142925,Rahul Kapoor,, f ,145.99,17-Apr-2025,Hyderabad,Fashion,Card
+111710,Rohan Chatterjee,31.0,Female,61.75,2024/05/20,Kolkata,Electronics,UPI
+195888,Rohan Joshi,43.0,M,51.57,05-Dec-2025,Mumbai,Home,NetBanking
+163676,Aarav Kapoor,8.0, m ,65.31,27-Sep-2024,Mumbai,Electronics,Wallet
+173822,  Aisha Patel  ,41.0,Female,35.49,13-Feb-2025,Hyderabad,Books,Cash
+108770,Neha Sharma,40.0,Male,88.12,16-Apr-2024,Pune,Beauty,UPI
+104925,Saanvi Singh,69.0,MALE,130.9,16-Aug-2025,Pune,Beauty,UPI
+143369,Diya Singh,22.0, m ,84.32,04/21/2025,Jaipur,Home,Wallet
+196261,Ananya Kapoor,35.0,F,114.24,04-Jan-2025,Delhi,Books,Wallet
+189312,Priya Nair,33.0,female,66.86,2025/01/03,Ahmedabad,Electronics,NetBanking
+109213,Riya Iyer,46.0, f ,102.23,04-Sep-2025,Jaipur,Beauty,UPI
+185053,Rahul Sharma,42.0,Female,60.85,06-Feb-2025,Pune,Home,Card
+191063,Neha Desai,32.0,female,81.7,2024/08/26,Hyderabad,Grocery,Cash
+136626,Sahil Singh,17.0,M,24.68,03/05/2025,Mumbai,Books,Card
+179491,Priya Reddy,27.0,F,52.72,09/30/2025,Chennai,Grocery,NetBanking
+182276,Arjun Desai,34.0,Male,67.16,31-Mar-2024,Mumbai,Home,Wallet
+113409,Sneha Nair,28.0,Female,72.68,13-Feb-2024,Delhi,Home,Wallet
+146320,Saanvi Chatterjee,28.0, f ,108.59,2024/12/12,Ahmedabad,Fashion,Card
+160601,Meera Singh,45.0,MALE,193.98,2024-01-30,Hyderabad,Electronics,Wallet
+100489,Ishaan Gupta,43.0,MALE,105.6,2025/04/30,Bengaluru,Electronics,Cash
+137999,Meera Desai,40.0,M,35.57,2025-09-12,Ahmedabad,Grocery,NetBanking
+154224,Aisha Desai,24.0, f ,92.54,01-Sep-2025,Ahmedabad,Electronics,NetBanking
+129653,Sahil Khan,30.0, m ,155.56,2024/12/17,Chennai,Books,Wallet
+162187,Riya Malhotra,38.0, f ,152.4,09-Oct-2025,Chennai,Grocery,NetBanking
+117926,Meera Patel,28.0,M,40.79,2025/10/29,Bengaluru,Books,Wallet
+123987,Ishaan Nair,11.0,,62.74,2024-01-29,Pune,Fashion,Cash
+192647,Kavya Sharma,54.0,M,55.97,2024/03/29,Ahmedabad,Beauty,Card
+134749,Riya Banerjee,39.0,F,87.18,2024/11/09,Kolkata,Books,UPI
+136664,Aisha Patel,38.0,MALE,52.16,2024/08/28,Bengaluru,Fashion,Card
+180436,Rahul Iyer,38.0,male,196.78,2025/02/14,Pune,Grocery,UPI
+153543,Rahul Kapoor,29.0,F,80.92,2025-02-22,Mumbai,Grocery,Card
+157460,Neha Sharma,32.0,Female,43.06,2024/02/21,Ahmedabad,Home,UPI
+152637,Neha Khan,11.0,F,113.22,2024/05/18,Mumbai,Beauty,UPI
+135786,Sahil Reddy,30.0,M,87.8,06-Aug-2024,Chennai,Electronics,Wallet
+101457,Ananya Gupta,62.0,female,92.02,2025-09-12,Pune,Electronics,Cash
+154703,Aditi Joshi,33.0,male,209.62,07/16/2025,Ahmedabad,Grocery,Cash
+141085,Rohan Banerjee,51.0,MALE,92.61,16-Jun-2025,Ahmedabad,Home,Card
+168449,Rahul Patel,49.0,Male,72.11,2024/07/08,Mumbai,Books,Wallet
+171747,Meera Chatterjee,31.0,male,69.26,01/01/2025,Mumbai,Books,NetBanking
+112628,Aisha Reddy,14.0,Male,153.85,2024/08/27,Delhi,Home,UPI
+116522,Riya Khan,20.0,FEMALE,67.82,13-Oct-2025,Kolkata,Fashion,NetBanking
+175335,Aarav Malhotra,36.0,Male,43.23,08-Jul-2024,Pune,Beauty,UPI
+126246,Meera Chatterjee,18.0,male,214.78,08/05/2024,Hyderabad,Grocery,UPI
+138102,Neha Gupta,35.0,M,49.39,2024/03/16,Bengaluru,Grocery,UPI
+193613,  Priya Sharma  ,46.0, m ,143.04,2024/08/05,Chennai,Books,NetBanking
+107925,Meera Reddy,29.0,female,95.83,10/01/2025,Ahmedabad,Grocery,UPI
+145431,Sahil Patel,22.0,M,110.3,07/29/2024,Kolkata,Electronics,Cash
+136390,Meera Singh,47.0,female,54.71,07-Feb-2025,Delhi,Fashion,UPI
+154826,Riya Malhotra,50.0,F,40.27,2025-10-29,pune,Home,UPI
+131713,Arjun Joshi,46.0,FEMALE,74.89,2024-01-31,Delhi,Beauty,UPI
+131301,Saanvi Reddy,61.0,Male,28.17,2025-10-07,Delhi,Grocery,Cash
+159959,Meera Patel,25.0,female,16.28,2024-03-21,chennai,Books,Cash
+178595,Meera Kapoor,48.0,MALE,137.17,12/18/2024,Bengaluru,Beauty,Wallet
+152067,Meera Joshi,39.0,F,63.83,2025/06/14,Bengaluru,Books,Wallet
+161616,Akash Kapoor,38.0,F,27.2,09/22/2024,Delhi,Beauty,Card
+149399,Kabir Banerjee,35.0,female,96.09,2025/12/01,Kolkata,Books,Card
+172122,Sneha Patel,30.0,Female,41.19,19-Nov-2024,Ahmedabad,Home,Cash
+114033,Diya Gupta,36.0,F,133.95,2025-07-23,Ahmedabad,Electronics,UPI
+155519,Aditi Nair,54.0,FEMALE,52.35,2025/07/26,Kolkata,Beauty,UPI
+127584,Riya Kapoor,21.0,Male,18.24,2025-12-23,Bengaluru,Home,UPI
+183689,Aisha Iyer,46.0, f ,207.37,2024-03-14,Chennai,Fashion,Card
+112023,Saanvi Joshi,10.0,,97.48,31-May-2024,bengaluru,Fashion,Wallet
+159091,Aarav Desai,46.0, f ,36.63,03/20/2025,Chennai,Beauty,UPI
+190858,Kavya Sharma,23.0,female,99.22,02-Oct-2025,Chennai,Books,Wallet
+166431,Kavya Gupta,41.0,male,98.82,2025/04/03,Mumbai,Home,Card
+150452,Akash Iyer,44.0,Male,89.82,04/26/2025, Delhi ,Home,Wallet
+165786,Aisha Reddy,30.0, f ,67.64,2025/02/20,Ahmedabad,Home,NetBanking
+177740,Ananya Banerjee,52.0,MALE,50.55,2025/11/09,Delhi,Beauty,Wallet
+116771,Rahul Gupta,13.0,F,85.42,23-Jan-2024,Delhi,Grocery,NetBanking
+184697,Kavya Nair,46.0,Female,55.47,05-Jan-2024,kolkata,Electronics,Card
+166568,Rohan Joshi,24.0,FEMALE,165.4,2024/06/29,Bengaluru,Fashion,Card
+198663,Ishaan Sharma,34.0,female,61.11,12/04/2025,Hyderabad,Home,Wallet
+178692,Akash Khan,16.0,MALE,19.49,2025/11/10,Kolkata,Books,NetBanking
+123674,Kavya Reddy,23.0,F,13.6,05/29/2024,Kolkata,Fashion,Wallet
+115328,Sneha Malhotra,38.0,Male,81.48,2024/05/28,Jaipur,Beauty,Wallet
+177395,Riya Sharma,42.0, m ,85.65,2024-01-03,Pune,Fashion,Cash
+134270,Meera Reddy,29.0,MALE,71.08,2025/12/20,Delhi,Books,Cash
+181711,Kabir Patel,36.0,male,69.3,2025-09-15,Ahmedabad,Fashion,UPI
+104347,Arjun Singh,43.0,male,87.81,08-Mar-2024,Kolkata,Home,Wallet
+169977,Kavya Mehta,54.0,Female,191.0,2025-13-40,Jaipur,Books,Card
+194030,Sneha Joshi,30.0,Female,118.31,2024-03-21,Mumbai,Fashion,UPI
+126586,Sneha Kapoor,43.0,FEMALE,74.06,11/05/2024,Pune,Fashion,Wallet
+188788,Aditi Desai,15.0,M,80.55,01-Jun-2025, Kolkata ,Fashion,Wallet
+195119,Aisha Khan,21.0, f ,2863.16,2025/03/13,Ahmedabad,Grocery,Cash
+126869,Sahil Reddy,,FEMALE,102.83,2025-13-40,Ahmedabad,Books,Cash
+180412,Sneha Singh,37.0,Female,66.43,2025-08-28,Chennai,Beauty,Cash
+159693,Neha Joshi,19.0,Male,286.59,10/21/2025,Bengaluru,Grocery,UPI
+146954,  Diya Singh  ,35.0,female,66.78,2024/07/15,Jaipur,Beauty,Card
+180476,Kabir Khan,32.0,female,48.38,2024/07/07,Chennai,Home,Wallet
+195289,Kabir Iyer,32.0, f ,24.02,04/16/2024,Mumbai,Home,Card
+105450,Sahil Chatterjee,27.0,M,87.31,2025/10/27,Bengaluru,Beauty,UPI
+188911,Neha Reddy,18.0, m ,78.65,14-Dec-2024,Jaipur,Grocery,UPI
+125596,Varun Gupta,43.0,MALE,45.08,2025-11-04,Kolkata,Fashion,Wallet
+142380,Diya Nair,39.0, m ,35.93,2024/11/13,Mumbai,Beauty,Cash
+158409,Rohan Chatterjee,,F,41.4,2025-07-06,Jaipur,Fashion,Card
+176113,Diya Malhotra,22.0,female,80.97,2025-11-17,Jaipur,Grocery,UPI
+165942,Arjun Sharma,31.0,Male,103.25,10-Sep-2024,Kolkata,Beauty,NetBanking
+161628,Diya Joshi,40.0,male,75.51,2025-03-26,Ahmedabad,Books,NetBanking
+183111,Diya Desai,43.0,female,30.09,2025-05-01,Pune,Books,Wallet
+195855,Rahul Reddy,28.0,,91.52,23-Nov-2024,Ahmedabad,Beauty,Wallet
+132121,Aarav Khan,34.0,female,41.96,2025-05-29,Pune,Books,Wallet
+128890,Kabir Reddy,40.0,Male,42.46,,Jaipur,Home,NetBanking
+123544,Akash Singh,36.0,,41.51,07/28/2025,Delhi,Fashion,NetBanking
+146049,Diya Banerjee,61.0,FEMALE,48.39,,Delhi,Home,UPI
+166574,Aisha Iyer,29.0,Male,34.54,2025/11/06,Pune,Electronics,Cash
+146300,Kabir Singh,26.0, f ,51.8,2024-08-07,Chennai,Books,Wallet
+114617,Riya Sharma,27.0,male,68.32,08-Dec-2024,Kolkata,Books,Wallet
+127407,Neha Sharma,26.0,male,177.84,2024-04-26,Chennai,Home,Card
+124082,Varun Kapoor,38.0,M,40.52,2024/04/18,Pune,Fashion,Wallet
+164984,Kavya Iyer,58.0,male,83.28,26-Feb-2025,Mumbai,Grocery,NetBanking
+122806,Varun Joshi,43.0,male,81.32,03-Feb-2024,Bengaluru,Electronics,Card
+150453,Aisha Nair,9.0,M,123.39,03-Mar-2025,Chennai,Grocery,Wallet
+149308,Ananya Mehta,58.0, f ,65.03,2025-01-05,BENGALURU,Grocery,Card
+147727,Rahul Banerjee,41.0, m ,16.34,2024/04/01,Delhi,Fashion,Wallet
+140671,Kabir Gupta,69.0,M,32.29,2024-06-15,Hyderabad,Beauty,NetBanking
+163462,Meera Nair,, m ,103.02,02/21/2024,Kolkata,Beauty,UPI
+130151,Aarav Banerjee,27.0,female,127.97,2025/08/23,KOLKATA,Beauty,Wallet
+112274,Aarav Kapoor,37.0,FEMALE,87.55,2024/02/09,Pune,Beauty,NetBanking
+109504,Varun Iyer,31.0,Male,113.98,2025-10-01,Ahmedabad,Books,Card
+178476,Diya Reddy,23.0,F,84.92,16-Dec-2025,Ahmedabad,Electronics,Cash
+113740,Aarav Iyer,24.0,Female,52.31,07/02/2024,Pune,Beauty,Wallet
+199458,Diya Patel,40.0, m ,67.15,18-Oct-2025,Mumbai,Fashion,Wallet
+174337,Kabir Singh,24.0,,69.82,2024/09/06,Jaipur,Beauty,Wallet
+163430,Varun Iyer,38.0,male,,08/26/2025, Kolkata ,Electronics,Card
+153651,Arjun Banerjee,46.0,F,49.22,2024-07-13,Pune,Electronics,Card
+124488,Ishaan Banerjee,68.0,female,51.72,27-Nov-2025,Jaipur,Books,NetBanking
+131443,Ishaan Joshi,42.0, f ,41.35,2025/11/28,Delhi,Grocery,NetBanking
+118822,Aditi Gupta,32.0, m ,26.84,2024/08/26,Jaipur,Electronics,Card
+137079,Aditi Chatterjee,28.0,Male,34.95,20-Jun-2025,Pune,Grocery,Cash
+128123,Sahil Sharma,31.0, m ,72.55,2024-07-02,Kolkata,Beauty,Wallet
+110589,Meera Sharma,25.0,Male,90.92,06/22/2024,Pune,Home,Cash
+199610,Neha Joshi,17.0, f ,35.5,03/10/2025,Ahmedabad,Fashion,UPI
+146710,Rahul Gupta,56.0, m ,64.6,2024-10-14,CHENNAI,Home,Card
+161098,Kabir Desai,24.0, f ,77.02,03-Nov-2024,Kolkata,Books,NetBanking
+163028,Arjun Reddy,16.0,FEMALE,101.19,2024-12-16,Chennai,Home,Card
+112275,Ananya Malhotra,37.0,,63.06,2025-07-01,Kolkata,Grocery,Wallet
+178129,Aarav Desai,39.0,Male,218.62,31-Aug-2024,Ahmedabad,Books,NetBanking
+113182,Rohan Chatterjee,9.0,,67.31,2024-02-26,Mumbai,Books,Wallet
+186773,Kavya Gupta,31.0,MALE,49.19,2025/05/13,Kolkata,Books,NetBanking
+151505,Neha Kapoor,43.0,F,54.15,16-Mar-2025,Pune,Home,Card
+137635,Akash Desai,49.0,Male,82.27,01/01/2024,Kolkata,Fashion,Wallet
+131569,Kabir Khan,39.0,M,19.93,12/01/2025,kolkata,Fashion,Cash
+173489,Priya Kapoor,31.0, m ,100.67,10/29/2025,Ahmedabad,Grocery,Wallet
+156537,Kabir Mehta,38.0,Female,48.35,28-Dec-2024,Bengaluru,Grocery,Card
+120240,Neha Nair,40.0,Male,294.83,2025-10-05,Bengaluru,Fashion,Cash
+120178,Ananya Desai,42.0,male,,2024-11-07,Delhi,Books,Wallet
+113975,Kabir Gupta,39.0,F,100.56,04-May-2024,Chennai,Fashion,UPI
+141021,Kabir Sharma,31.0,M,195.26,2025/05/24,Ahmedabad,Books,Card
+131236,Varun Chatterjee,37.0,female,57.82,2025/07/04,Hyderabad,Electronics,Cash
+184079,Arjun Nair,27.0,M,82.82,07/17/2024,Chennai,Beauty,NetBanking
+154680,Kabir Sharma,12.0,FEMALE,38.26,27-Dec-2024,Ahmedabad,Books,NetBanking
+173691,Aditi Iyer,20.0,male,157.42,10/20/2024,Kolkata,Grocery,Card
+116597,Priya Khan,26.0,M,61.98,21-Oct-2024,Chennai,Beauty,Wallet
+166840,Aditi Desai,49.0, f ,42.52,2024-11-24,Hyderabad,Home,Cash
+168616,Aditi Iyer,36.0,Female,183.53,2024/01/31,Jaipur,Electronics,UPI
+150035,Aditi Khan,28.0,male,89.93,2024/08/13,Bengaluru,Electronics,NetBanking
+152054,Arjun Malhotra,60.0,male,56.29,2025-01-22,Chennai,Fashion,NetBanking
+118947,Ananya Chatterjee,26.0,male,67.48,20-Mar-2025,Pune,Electronics,UPI
+178036,Ananya Kapoor,7.0,male,-148.72,2024/04/23,Kolkata,Fashion,Cash
+129475,Ishaan Khan,26.0,FEMALE,40.63,2025/06/24,Delhi,Books,Wallet
+196819,Riya Patel,53.0,Male,102.25,23-Nov-2024,Mumbai,Grocery,NetBanking
+112375,Aisha Banerjee,-2.0,F,58.4,2024-01-23,Chennai,Home,NetBanking
+180489,Sneha Patel,42.0,female,203.92,2025/12/19,Chennai,Home,Wallet
